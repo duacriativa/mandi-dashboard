@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-28T18:38:43.986Z",
+  "updatedAt": "2026-11-29T18:58:48.982Z",
   "defaultPeriod": "30d",
   "defaultRevenueMode": "confirmed",
   "periodsByMode": {
     "total": {
       "7d": {
         "period": {
-          "start": "2026-11-21",
-          "end": "2026-11-28"
+          "start": "2026-11-22",
+          "end": "2026-11-29"
         },
         "kpis": {
           "revenue": {
@@ -50,8 +50,8 @@
       },
       "30d": {
         "period": {
-          "start": "2026-10-29",
-          "end": "2026-11-28"
+          "start": "2026-10-30",
+          "end": "2026-11-29"
         },
         "kpis": {
           "revenue": {
@@ -94,8 +94,8 @@
       },
       "90d": {
         "period": {
-          "start": "2026-08-30",
-          "end": "2026-11-28"
+          "start": "2026-08-31",
+          "end": "2026-11-29"
         },
         "kpis": {
           "revenue": {
@@ -231,7 +231,7 @@
       "current_month": {
         "period": {
           "start": "2026-11-01",
-          "end": "2026-11-28"
+          "end": "2026-11-29"
         },
         "kpis": {
           "revenue": {
@@ -408,8 +408,8 @@
     "confirmed": {
       "7d": {
         "period": {
-          "start": "2026-11-21",
-          "end": "2026-11-28"
+          "start": "2026-11-22",
+          "end": "2026-11-29"
         },
         "kpis": {
           "revenue": {
@@ -452,8 +452,8 @@
       },
       "30d": {
         "period": {
-          "start": "2026-10-29",
-          "end": "2026-11-28"
+          "start": "2026-10-30",
+          "end": "2026-11-29"
         },
         "kpis": {
           "revenue": {
@@ -496,8 +496,8 @@
       },
       "90d": {
         "period": {
-          "start": "2026-08-30",
-          "end": "2026-11-28"
+          "start": "2026-08-31",
+          "end": "2026-11-29"
         },
         "kpis": {
           "revenue": {
@@ -633,7 +633,7 @@
       "current_month": {
         "period": {
           "start": "2026-11-01",
-          "end": "2026-11-28"
+          "end": "2026-11-29"
         },
         "kpis": {
           "revenue": {
@@ -811,8 +811,8 @@
   "periods": {
     "7d": {
       "period": {
-        "start": "2026-11-21",
-        "end": "2026-11-28"
+        "start": "2026-11-22",
+        "end": "2026-11-29"
       },
       "kpis": {
         "revenue": {
@@ -855,8 +855,8 @@
     },
     "30d": {
       "period": {
-        "start": "2026-10-29",
-        "end": "2026-11-28"
+        "start": "2026-10-30",
+        "end": "2026-11-29"
       },
       "kpis": {
         "revenue": {
@@ -899,8 +899,8 @@
     },
     "90d": {
       "period": {
-        "start": "2026-08-30",
-        "end": "2026-11-28"
+        "start": "2026-08-31",
+        "end": "2026-11-29"
       },
       "kpis": {
         "revenue": {
@@ -1036,7 +1036,7 @@
     "current_month": {
       "period": {
         "start": "2026-11-01",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "kpis": {
         "revenue": {
@@ -1421,68 +1421,8 @@
   },
   "checkout": {
     "disponivel": true,
-    "desde": "2026-08-30",
+    "desde": "2026-08-31",
     "abandonedFlat": [
-      {
-        "d": "2026-08-31T03:05:33-03:00",
-        "t": 359,
-        "li": [
-          {
-            "n": "CAMISETA PIMA - MASC - PRETO",
-            "q": 1
-          },
-          {
-            "n": "CAMISETA PIMA - MASC - SELVA",
-            "q": 1
-          },
-          {
-            "n": "CAMISETA PIMA - MASC - DEEP BLUE",
-            "q": 1
-          }
-        ]
-      },
-      {
-        "d": "2026-08-31T09:08:33-03:00",
-        "t": 368.9,
-        "li": [
-          {
-            "n": "CAMISETA PIMA - MASC - PRETO",
-            "q": 3
-          }
-        ]
-      },
-      {
-        "d": "2026-08-31T13:00:35-03:00",
-        "t": 159.8,
-        "li": [
-          {
-            "n": "CAMISETA PIMA - INF - BRANCO",
-            "q": 1
-          },
-          {
-            "n": "CAMISETA PIMA - INF - PRETO",
-            "q": 1
-          }
-        ]
-      },
-      {
-        "d": "2026-08-31T13:23:05-03:00",
-        "t": 259.7,
-        "li": [
-          {
-            "n": "CAMISETA MODAL TECH - INF - PRETO",
-            "q": 1
-          },
-          {
-            "n": "CAMISETA ALGODÃO PREMIUM - INF - ATLÂNTICO",
-            "q": 1
-          },
-          {
-            "n": "MODAL TECH // FEMININO // BRANCO",
-            "q": 1
-          }
-        ]
-      },
       {
         "d": "2026-09-03T17:59:33-03:00",
         "t": 419.4,
@@ -1939,7 +1879,7 @@
         "sku": "542",
         "preco": 149.9,
         "ultimaVenda": "2026-10-01",
-        "diasSemVender": 58,
+        "diasSemVender": 59,
         "qtd": 1
       },
       {
@@ -1948,7 +1888,7 @@
         "sku": "203",
         "preco": 149.9,
         "ultimaVenda": "2026-10-01",
-        "diasSemVender": 57,
+        "diasSemVender": 58,
         "qtd": 2
       },
       {
@@ -1957,7 +1897,7 @@
         "sku": "826",
         "preco": 149.9,
         "ultimaVenda": "2026-10-01",
-        "diasSemVender": 58,
+        "diasSemVender": 59,
         "qtd": 3
       }
     ],
@@ -5558,7 +5498,7 @@
         "sku": "128",
         "preco": 79.9,
         "ultimaVenda": "2026-10-03",
-        "diasSemVender": 56,
+        "diasSemVender": 57,
         "qtd": 0
       },
       {
@@ -5567,7 +5507,7 @@
         "sku": "415",
         "preco": 79.9,
         "ultimaVenda": "2026-10-03",
-        "diasSemVender": 56,
+        "diasSemVender": 57,
         "qtd": 0
       },
       {
@@ -5576,7 +5516,7 @@
         "sku": "363",
         "preco": 149.9,
         "ultimaVenda": "2026-09-30",
-        "diasSemVender": 58,
+        "diasSemVender": 59,
         "qtd": 0
       },
       {
@@ -6975,14 +6915,6 @@
   },
   "marketing": {
     "dailyAds": [
-      {
-        "date": "2026-07-31",
-        "spend": 116.1,
-        "metaRevenue": 1391.55,
-        "purchases": 4,
-        "impressions": 12301,
-        "clicks": 465
-      },
       {
         "date": "2026-08-01",
         "spend": 34.5,
@@ -10121,7 +10053,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Seu dia em Salvador, com mais conforto 2026-10-14-1c5df13c001a61c17ef9bbcf6837819d",
-        "thumb": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/850927307_1532281361998261_4076501326451793094_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=JLcYfWtPujsQ7kNvwEu_2Kb&_nc_oc=Adr5ohLpCFJjRqhem0oFzOlhoXyUd7OmS0dx39qUFu0gRtIqTYZp9VRxAatQRMqtUn4&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQJ0vnLyBnNB_Rt-qy6y1qOora4t3bBOMjJit_Bv06LSXd_RVJa_KY7dJNeaSefz-5dyS16WBdy_XQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWMOvdli15YELDuuZViiEuUhEv_5o0LOyQbDkg1Ldv2HQ&oe=6B1103FF"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/850927307_1532281361998261_4076501326451793094_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=JLcYfWtPujsQ7kNvwGONl8C&_nc_oc=AdpuggX2FNpwL5dGsuLjiAVthG_0WgAlix96jPgywtr9a2q0Eu2XqA1ziDDVbUStMe4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQKsalW3GZxDG2NRxf7foCi6GsDZia8nDOKv88EqR2zopyWUVWtxW0Kl3bZozlQtSnhnqs74HpXqzg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUx5p4UbPWL5Jr9QS7jBfqmG76-7oyPfe1aZiD3Z0otUw&oe=6B12557F"
       },
       {
         "id": "120251454345770345",
@@ -10130,7 +10062,7 @@
         "campaignId": "120251454345820345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-14-66b2e7622a14171b28d63fedb47fd63b",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/838902865_1609599383435207_1642980736391843681_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8FHISDhP-RQQ7kNvwEpAQ6p&_nc_oc=Adr4aT5YxMF_5SH11NbAe2Ef5TlrIwlEDSOFDDh8wi5dOoMxvqy-4E_7VveA3zyyjAk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQIcBece7TZDdkVLvtKhMFtjSNNQXmM2NjYWtaFQXGrkLuewh1VsEasemArK3o9oq-MtL3z8Amnmvw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQW1HIFV-gjQQFs3M-64hUi1hhpMdHMIXJlEQgSiC-17SQ&oe=6B10E023"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/838902865_1609599383435207_1642980736391843681_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8FHISDhP-RQQ7kNvwEvJAg9&_nc_oc=AdrIP52b_5Mwpc6_K67i8ERpU5GMBcfgHLRnrOn7c4e9mLc1MJJYytkZl9IJShJEyDA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQImz4HGQOjLuxBM8VNGTMxk3WABWJNzHWVAA5orPdbOl1KfVZfht6TrxbFM72i48CvC4wj0y4-T6w&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUNvWR0wUk5WP05C0c9LzzahgmhK6tyMWPiLIPKtcZEYw&oe=6B1231A3"
       },
       {
         "id": "120251453933580345",
@@ -10139,7 +10071,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥 2026-10-13-a6fe26d6306bff777159d0d9036c9c62",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=T443VBFf5xkQ7kNvwFQ5xQC&_nc_oc=AdpXA3xFTjBTkFA1pt_3ffjsbxgsVdutZXp4UmwVrsJn7vSp4V4sjD_rWJb2SHj1Dhg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQKLCgKgN28xROwT3c8ZW7NqhrmFLADyzjhZ8UeEljNGFYwZT_F4IXKtOxYM01308i7fmJ44CWBrlQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQU2Dlm8ucDV9zhCuLGW7-WK6Sx06K6wRm3GykCI_vIJzA&oe=6B10EDA3"
+        "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=T443VBFf5xkQ7kNvwFNDswH&_nc_oc=AdpYOy2jcPz2v2IuIlitbSXd8kuPgP0xd97O6YZwi2ZJoXvuUBmkkg-R_F2evlCvQlU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQL7kzYpIHxgIbYlaojIkKq0SNOmeOAmkjpXQc2kiMeZ_eYmfve5SRyL2icVhsoN2A-lnnlFM4w0Zg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQWEua7SNKWozKl37twwjRmgMCxuPwS0_UYcm7hDczqwoQ&oe=6B123F23"
       },
       {
         "id": "120251454345760345",
@@ -10148,7 +10080,7 @@
         "campaignId": "120251454345820345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Para todos os lugares, nós temos uma MANDI perfeita para você! ⚡️ 2026-10-13-4fc2619c4f865455599aa09e42bd8bfb",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rmZxP1qNHPgQ7kNvwE2ozht&_nc_oc=AdrM3e3niaUmj3k9eHIxZhvxtyqsCXOtGx8D6YocI7BArzprne6RSE8bYmrc2SfVjTY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQL5tGoC0RLldOzGdWyxGwbbV1d4vs6qGBHSV_TOi-RGFZ-41cd25J4HD7RnMtOXQIpDzVSAYpKfPg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQWnyB1YWn6wYHyS1Q8z3nCp4uYDcVRuKurb2auW0TKODQ&oe=6B10DA48"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rmZxP1qNHPgQ7kNvwG1X8Wa&_nc_oc=Adq7NPgdD8zjYRaYzT1CClBtLnjr4CJ5cOn4U1n2jILLVQNwNwoK6gM9QxNlfxZLtzA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQIzONyGFAVrdEWgVCw-YE75tkd_zw0zpwksOpgqnJ89pPUyUu3ecjeh3g4Qb2jZVX36Fvs6oKAXOA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQW0hpcfilNMlmvkdRAxvLfkLr8TUQ0HI6x03iXNQD1tOA&oe=6B126408"
       },
       {
         "id": "120251453933560345",
@@ -10157,7 +10089,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Vestir bem em qualquer lugar? 2026-10-13-370c1197c882a8c3ae5776c0c531f2d8",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Xg3MJvGHf4kQ7kNvwEVHMoR&_nc_oc=AdqwaZza1TEgmLp6HfsA_yREXcQ4VBduMchhq_26cFdNhHkl9FiY_iu0GcJYdwY4S3M&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQL6XfWAn-IfJVTBhXXew3Rfyrygg3bjxdaV3-qFRidIObdRC0gXgJybL3CjhWcLucZSJNJ4zc7XRw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQU6deWBe8hwqJF5BBCLl1jHB1O7ibhvN-FNZi7M5BHB4Q&oe=6B10F9E7"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Xg3MJvGHf4kQ7kNvwE4PPzZ&_nc_oc=AdpZZCqs_ZxvDFI7XJe2o8bjv_QBXPD8U7JVHo6gAlDv9eQ0F_zXYomp3gefM2dsCtc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQJHjXlH7AirKa_fIgErIUyEsnHdAVknoudJF1C4YPY-gF5gSojsXod3eig0u0rgFvXh6NSs4bnfCg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUi5gmJBF5ooiq7YJWgpzg0h_qr1vlPtSrqhVDqEjjXIA&oe=6B124B67"
       },
       {
         "id": "120251454345800345",
@@ -10166,7 +10098,7 @@
         "campaignId": "120251454345820345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Vestir bem em qualquer lugar? 2026-10-13-370c1197c882a8c3ae5776c0c531f2d8",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Xg3MJvGHf4kQ7kNvwEVHMoR&_nc_oc=AdqwaZza1TEgmLp6HfsA_yREXcQ4VBduMchhq_26cFdNhHkl9FiY_iu0GcJYdwY4S3M&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQL6XfWAn-IfJVTBhXXew3Rfyrygg3bjxdaV3-qFRidIObdRC0gXgJybL3CjhWcLucZSJNJ4zc7XRw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQU6deWBe8hwqJF5BBCLl1jHB1O7ibhvN-FNZi7M5BHB4Q&oe=6B10F9E7"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Xg3MJvGHf4kQ7kNvwE4PPzZ&_nc_oc=AdpZZCqs_ZxvDFI7XJe2o8bjv_QBXPD8U7JVHo6gAlDv9eQ0F_zXYomp3gefM2dsCtc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQJHjXlH7AirKa_fIgErIUyEsnHdAVknoudJF1C4YPY-gF5gSojsXod3eig0u0rgFvXh6NSs4bnfCg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUi5gmJBF5ooiq7YJWgpzg0h_qr1vlPtSrqhVDqEjjXIA&oe=6B124B67"
       },
       {
         "id": "120251454345780345",
@@ -10175,7 +10107,7 @@
         "campaignId": "120251454345820345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-14-9af8ca2480086137a2a80bb738fb70dc",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/839164455_1421294883532515_728141379252146546_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Ns4GKQl8g1QQ7kNvwHPt4oc&_nc_oc=AdohSUia3ILd157gkemSgepE3pIqPV-nEY0lODMc6yPg2ops59-0lGUEYYacXhsLNDk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQKijSn9x175KhGc9NR0JdffEgGy4armONh4jGnACfh60K2K6efZbdUdL-gOo6lMqq39TtSjYvqcOA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQW4NICudij6r2wqgitcO9FCYnJl7VWmzp3z-jCLi4PtVw&oe=6B10DFDC"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/839164455_1421294883532515_728141379252146546_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Ns4GKQl8g1QQ7kNvwF_sIMc&_nc_oc=Ado8tfmf27yFIbm-uWnHGDf5rukc-WN8ZUwwqrxVbSyccvSxqUy_3u3NwyXrSOeNikc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQK8pC2Clx8mIX1ItWcZsDfHhCwnOXN3k0tToEFJYrjRjpfx-iBmCAeSTx2K3QDhYPJSmPleokmTXg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVNMe7et-3Gt7yACMY7Iwmvn9-w6a_dfKNVLDre2p_HNw&oe=6B12315C"
       },
       {
         "id": "120251454345790345",
@@ -10184,7 +10116,7 @@
         "campaignId": "120251454345820345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥 2026-10-13-a6fe26d6306bff777159d0d9036c9c62",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=T443VBFf5xkQ7kNvwFQ5xQC&_nc_oc=AdpXA3xFTjBTkFA1pt_3ffjsbxgsVdutZXp4UmwVrsJn7vSp4V4sjD_rWJb2SHj1Dhg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQKLCgKgN28xROwT3c8ZW7NqhrmFLADyzjhZ8UeEljNGFYwZT_F4IXKtOxYM01308i7fmJ44CWBrlQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQU2Dlm8ucDV9zhCuLGW7-WK6Sx06K6wRm3GykCI_vIJzA&oe=6B10EDA3"
+        "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=T443VBFf5xkQ7kNvwFNDswH&_nc_oc=AdpYOy2jcPz2v2IuIlitbSXd8kuPgP0xd97O6YZwi2ZJoXvuUBmkkg-R_F2evlCvQlU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQL7kzYpIHxgIbYlaojIkKq0SNOmeOAmkjpXQc2kiMeZ_eYmfve5SRyL2icVhsoN2A-lnnlFM4w0Zg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQWEua7SNKWozKl37twwjRmgMCxuPwS0_UYcm7hDczqwoQ&oe=6B123F23"
       },
       {
         "id": "120251453933540345",
@@ -10193,7 +10125,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Para todos os lugares, nós temos uma MANDI perfeita para você! ⚡️ 2026-10-13-4fc2619c4f865455599aa09e42bd8bfb",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rmZxP1qNHPgQ7kNvwE2ozht&_nc_oc=AdrM3e3niaUmj3k9eHIxZhvxtyqsCXOtGx8D6YocI7BArzprne6RSE8bYmrc2SfVjTY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQL5tGoC0RLldOzGdWyxGwbbV1d4vs6qGBHSV_TOi-RGFZ-41cd25J4HD7RnMtOXQIpDzVSAYpKfPg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQWnyB1YWn6wYHyS1Q8z3nCp4uYDcVRuKurb2auW0TKODQ&oe=6B10DA48"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rmZxP1qNHPgQ7kNvwG1X8Wa&_nc_oc=Adq7NPgdD8zjYRaYzT1CClBtLnjr4CJ5cOn4U1n2jILLVQNwNwoK6gM9QxNlfxZLtzA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQIzONyGFAVrdEWgVCw-YE75tkd_zw0zpwksOpgqnJ89pPUyUu3ecjeh3g4Qb2jZVX36Fvs6oKAXOA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQW0hpcfilNMlmvkdRAxvLfkLr8TUQ0HI6x03iXNQD1tOA&oe=6B126408"
       },
       {
         "id": "120251453939740345",
@@ -10202,7 +10134,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Leveza para a rotina em Salvador 2026-10-14-376f46d2c8b722870b18eb8df13cbf67",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/847570956_1132859432429581_1854895910338893313_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=zTTWjzL-AMcQ7kNvwHvatHS&_nc_oc=AdpJCImO3N5jFS1ee9BEcy_GOggheN_jhlSrE0qPaIns5fAQHdK4vqk_2TwxBm2EIKo&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQLPx0lDPYXSs8iCHnwp1Igx5bqw4U3Y7q0xx0vrdbS0k7mzhUikQuMw3xqfVJvbFqucfv5lm6HjSQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUxzem8CErSpS25KsLz0OFr7N3yKbki1izF_QLROzXgSg&oe=6B10EE45"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/847570956_1132859432429581_1854895910338893313_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=zTTWjzL-AMcQ7kNvwHRBPmA&_nc_oc=Adoj7tj7V8yVMZBvVLkTSffe4Ss3HLn8A51Op_UoCmLiwqKncH5askBUfviMQOdNFNI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQLD8YI3hlfrDNRv52t1pCCwahkx4PcEvLgUVzj2pm1djLMEeebThNs0ASI83C4ap0_u8CKRP6ZmeA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQV7wrZWEgAdeE2i06d3EdUvbB1cOdemuXczYC7lfJ0HWg&oe=6B123FC5"
       },
       {
         "id": "120251454024230345",
@@ -10211,7 +10143,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "{{product.name}}{{product.price strip_zeros}} 2026-10-14-88c55824a050f3868d52b8652571b2f0",
-        "thumb": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.2147-6/75341531_494485104475166_2751028116179648512_n.png?_nc_cat=1&ccb=1-7&_nc_ohc=xBtyYLrPUBQQ7kNvwGjX4zG&_nc_oc=Adoqoqn34JgtD4S0Z5I9zoonUW2S0XHIjt2fy7aBtl6te23pdOwdTyBXxmISL9kkl_M&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQK7OEz2Tm0mrasFKGKbxgeC_BtXZaP_MgcNe1KgFZGxfzHEMsNKd9vsxEf3jQcegKc0W79HvhYC-w&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=39b8c1&_nc_sid=58080a&oh=00_AQVnflxDnycHECrYB9FcdQotNjZHH1n2mJFQ1XCVj6Jbmg&oe=6B110804"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.2147-6/75341531_494485104475166_2751028116179648512_n.png?_nc_cat=1&ccb=1-7&_nc_ohc=xBtyYLrPUBQQ7kNvwGtVeDm&_nc_oc=Adr5_jW2HmKqjZFJsFMut7wygeM-y191dfJjOS4s6CnZWseOaEn8pCFMYpYQtNC7u1s&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQLtg334dqOttrg4Xo33CL9j0z6zdI-oy2ajanfiIBCGaHRJTEhiXID2sjbUHYlj6FbZoGhsXHLUOQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=39b8c1&_nc_sid=58080a&oh=00_AQV0OxNR7A8zUVRiZQTnXBAZeK7_Lurp2_BOMU5P2JC9vQ&oe=6B125984"
       },
       {
         "id": "120251136345120345",
@@ -10220,7 +10152,7 @@
         "campaignId": "120251136301990345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Para todos os lugares, nós temos uma MANDI perfeita para você! ⚡️ 2026-10-13-4fc2619c4f865455599aa09e42bd8bfb",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rmZxP1qNHPgQ7kNvwE2ozht&_nc_oc=AdrM3e3niaUmj3k9eHIxZhvxtyqsCXOtGx8D6YocI7BArzprne6RSE8bYmrc2SfVjTY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQL5tGoC0RLldOzGdWyxGwbbV1d4vs6qGBHSV_TOi-RGFZ-41cd25J4HD7RnMtOXQIpDzVSAYpKfPg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQWnyB1YWn6wYHyS1Q8z3nCp4uYDcVRuKurb2auW0TKODQ&oe=6B10DA48"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rmZxP1qNHPgQ7kNvwG1X8Wa&_nc_oc=Adq7NPgdD8zjYRaYzT1CClBtLnjr4CJ5cOn4U1n2jILLVQNwNwoK6gM9QxNlfxZLtzA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQIzONyGFAVrdEWgVCw-YE75tkd_zw0zpwksOpgqnJ89pPUyUu3ecjeh3g4Qb2jZVX36Fvs6oKAXOA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQW0hpcfilNMlmvkdRAxvLfkLr8TUQ0HI6x03iXNQD1tOA&oe=6B126408"
       },
       {
         "id": "120251136345110345",
@@ -10229,7 +10161,7 @@
         "campaignId": "120251136301990345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Vestir bem em qualquer lugar? 2026-10-13-370c1197c882a8c3ae5776c0c531f2d8",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Xg3MJvGHf4kQ7kNvwEVHMoR&_nc_oc=AdqwaZza1TEgmLp6HfsA_yREXcQ4VBduMchhq_26cFdNhHkl9FiY_iu0GcJYdwY4S3M&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQL6XfWAn-IfJVTBhXXew3Rfyrygg3bjxdaV3-qFRidIObdRC0gXgJybL3CjhWcLucZSJNJ4zc7XRw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQU6deWBe8hwqJF5BBCLl1jHB1O7ibhvN-FNZi7M5BHB4Q&oe=6B10F9E7"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Xg3MJvGHf4kQ7kNvwE4PPzZ&_nc_oc=AdpZZCqs_ZxvDFI7XJe2o8bjv_QBXPD8U7JVHo6gAlDv9eQ0F_zXYomp3gefM2dsCtc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQJHjXlH7AirKa_fIgErIUyEsnHdAVknoudJF1C4YPY-gF5gSojsXod3eig0u0rgFvXh6NSs4bnfCg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUi5gmJBF5ooiq7YJWgpzg0h_qr1vlPtSrqhVDqEjjXIA&oe=6B124B67"
       },
       {
         "id": "120251136345130345",
@@ -10238,7 +10170,7 @@
         "campaignId": "120251136301990345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥 2026-10-13-a6fe26d6306bff777159d0d9036c9c62",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=T443VBFf5xkQ7kNvwFQ5xQC&_nc_oc=AdpXA3xFTjBTkFA1pt_3ffjsbxgsVdutZXp4UmwVrsJn7vSp4V4sjD_rWJb2SHj1Dhg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQKLCgKgN28xROwT3c8ZW7NqhrmFLADyzjhZ8UeEljNGFYwZT_F4IXKtOxYM01308i7fmJ44CWBrlQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQU2Dlm8ucDV9zhCuLGW7-WK6Sx06K6wRm3GykCI_vIJzA&oe=6B10EDA3"
+        "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=T443VBFf5xkQ7kNvwFNDswH&_nc_oc=AdpYOy2jcPz2v2IuIlitbSXd8kuPgP0xd97O6YZwi2ZJoXvuUBmkkg-R_F2evlCvQlU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQL7kzYpIHxgIbYlaojIkKq0SNOmeOAmkjpXQc2kiMeZ_eYmfve5SRyL2icVhsoN2A-lnnlFM4w0Zg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQWEua7SNKWozKl37twwjRmgMCxuPwS0_UYcm7hDczqwoQ&oe=6B123F23"
       },
       {
         "id": "120251350038990345",
@@ -10247,7 +10179,7 @@
         "campaignId": "120251350039020345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-07-c499fa9ab2b28c8834dd229225b1b6ce",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/839164455_1421294883532515_728141379252146546_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Ns4GKQl8g1QQ7kNvwHPt4oc&_nc_oc=AdohSUia3ILd157gkemSgepE3pIqPV-nEY0lODMc6yPg2ops59-0lGUEYYacXhsLNDk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQJ_UotvW7NYN7badr4IGDioyBfAhWzzyzDVlWk1vswWpXfzHd3d3rZGYdfucOCK_x32LftknOfLhQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWaCDSnVrqyVwSoP88PfG5X-XkBoaRs_jPPoFhUKdwtPA&oe=6B10DFDC"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/839164455_1421294883532515_728141379252146546_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Ns4GKQl8g1QQ7kNvwF_sIMc&_nc_oc=Ado8tfmf27yFIbm-uWnHGDf5rukc-WN8ZUwwqrxVbSyccvSxqUy_3u3NwyXrSOeNikc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQIePkPgPbKfr3JG0Cbhk0OltWpos5m1Jq7gjGXcWy_c_fK4Z2FZAiBtFlRUnX9VHYl_wizqTsSkvw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQX8m-c3PZEkC9yUa4FAYOBcS91tzqRJJSbuVWYpbVxUVQ&oe=6B12315C"
       },
       {
         "id": "120251350138260345",
@@ -10256,7 +10188,7 @@
         "campaignId": "120251350039020345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-07-44bc7f767706a18542544d9a2c694782",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/840420309_2923205434723980_6173888088205147271_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=A4BNgUh4XLkQ7kNvwEPuDpB&_nc_oc=AdqX4ya-1o9PtAiqH3hi6wJLPpYBZqPRpKbCZ1i1IH0nVrTn7e9IF-oymg57e8LVtSU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQJ39JaCGYXg7hz6k1106BtqoQoIKckahP_W7A4-I1zh-dzUga74X4mYLlTsCUStjNkeI0uutAGujw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVp4cwWxQKtm58vFkx4jYnSH2fNp_5weVLoAVqt_LG9Zw&oe=6B10F96E"
+        "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/840420309_2923205434723980_6173888088205147271_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=A4BNgUh4XLkQ7kNvwGDGBHY&_nc_oc=AdpoafoHoLj9JZcEG4J3D75NocgRMXtjiB-6jmyAUpT_LPjy2eVTnbUeKwWEtNgtv90&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQISwpXqOXSkW9Ac-LVcHsOTwaBrKfydDU6dkOcA2UWb8kV5LOouCh4P_MKyrx-Oe6CHEZ-S4jsUUQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVvQxpHXwddSzkzi97kh4usmLkHGHP6yCal-sTUrIQyHw&oe=6B124AEE"
       },
       {
         "id": "120251350138270345",
@@ -10265,46 +10197,10 @@
         "campaignId": "120251350039020345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-07-f1900277eb5d4a4bd141a39e620595ee",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/838902865_1609599383435207_1642980736391843681_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8FHISDhP-RQQ7kNvwEpAQ6p&_nc_oc=Adr4aT5YxMF_5SH11NbAe2Ef5TlrIwlEDSOFDDh8wi5dOoMxvqy-4E_7VveA3zyyjAk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=CaW-8us_0wZQXFVzEl7OUQ&_nc_tpa=Q5bMBQK2-58vI_e17rBsn4kCR2zkTdKA07siDYB4mtuPA3nwkJazYQ1wB28vMazuNyq1lDTCI4WOz0yesQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUaOg0ED2xXzPQnPYbwZxV5AXYikb_fbM9bkN-W0vPxKA&oe=6B10E023"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/838902865_1609599383435207_1642980736391843681_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8FHISDhP-RQQ7kNvwEvJAg9&_nc_oc=AdrIP52b_5Mwpc6_K67i8ERpU5GMBcfgHLRnrOn7c4e9mLc1MJJYytkZl9IJShJEyDA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=4eH8atVl0sKl0nD0byfedQ&_nc_tpa=Q5bMBQJidJHywZ_nzkxcZGuIxYGlGwaKeUxFK4rqTjo6wbl2NaqJSaAijPNqkVdPrsn5NIy8QSw738pguA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXyt4hQXpIZEQr-ymcTntN3gyFjvGUcxIM7PHGjQ0rYbA&oe=6B1231A3"
       }
     ],
     "dailyByCampaign": [
-      {
-        "d": "2026-07-31",
-        "id": "120235277482860345",
-        "s": 30.84,
-        "v": 359,
-        "c": 1,
-        "i": 1227,
-        "k": 16
-      },
-      {
-        "d": "2026-07-31",
-        "id": "120246852085820345",
-        "s": 18.03,
-        "v": 0,
-        "c": 0,
-        "i": 8827,
-        "k": 412
-      },
-      {
-        "d": "2026-07-31",
-        "id": "120246974598140345",
-        "s": 31.54,
-        "v": 518.8,
-        "c": 1,
-        "i": 1163,
-        "k": 18
-      },
-      {
-        "d": "2026-07-31",
-        "id": "120249782298130345",
-        "s": 35.69,
-        "v": 513.75,
-        "c": 2,
-        "i": 1084,
-        "k": 19
-      },
       {
         "d": "2026-08-01",
         "id": "120235277482860345",
@@ -11036,51 +10932,6 @@
       }
     ],
     "dailyByAdset": [
-      {
-        "d": "2026-07-31",
-        "id": "120235277482880345",
-        "s": 30.84,
-        "v": 359,
-        "c": 1,
-        "i": 1227,
-        "k": 16
-      },
-      {
-        "d": "2026-07-31",
-        "id": "120246867973920345",
-        "s": 0.03,
-        "v": 0,
-        "c": 0,
-        "i": 7,
-        "k": 0
-      },
-      {
-        "d": "2026-07-31",
-        "id": "120248255091030345",
-        "s": 31.54,
-        "v": 518.8,
-        "c": 1,
-        "i": 1163,
-        "k": 18
-      },
-      {
-        "d": "2026-07-31",
-        "id": "120249782298100345",
-        "s": 35.69,
-        "v": 513.75,
-        "c": 2,
-        "i": 1084,
-        "k": 19
-      },
-      {
-        "d": "2026-07-31",
-        "id": "120249792971140345",
-        "s": 18,
-        "v": 0,
-        "c": 0,
-        "i": 8820,
-        "k": 412
-      },
       {
         "d": "2026-08-01",
         "id": "120235277482880345",
@@ -11849,42 +11700,6 @@
     ],
     "dailyByAd": [
       {
-        "d": "2026-09-29",
-        "id": "120251136302200345",
-        "s": 8.79,
-        "v": 0,
-        "c": 0,
-        "i": 384,
-        "k": 9
-      },
-      {
-        "d": "2026-09-29",
-        "id": "120251136345110345",
-        "s": 16.43,
-        "v": 0,
-        "c": 0,
-        "i": 557,
-        "k": 6
-      },
-      {
-        "d": "2026-09-29",
-        "id": "120251136345120345",
-        "s": 0.26,
-        "v": 0,
-        "c": 0,
-        "i": 8,
-        "k": 0
-      },
-      {
-        "d": "2026-09-29",
-        "id": "120251136345130345",
-        "s": 0.12,
-        "v": 0,
-        "c": 0,
-        "i": 3,
-        "k": 0
-      },
-      {
         "d": "2026-09-30",
         "id": "120251136302200345",
         "s": 19.72,
@@ -12551,8 +12366,8 @@
         "k": 1
       }
     ],
-    "updatedAt": "2026-11-28T18:38:46.676Z",
-    "historyStart": "2026-07-31",
+    "updatedAt": "2026-11-29T18:58:51.834Z",
+    "historyStart": "2026-08-01",
     "spend": 0,
     "roas": null,
     "cac": null
@@ -12560,29 +12375,29 @@
   "instagram": {
     "disponivel": true,
     "username": "soumandi.br",
-    "seguidores": 2893,
+    "seguidores": 2892,
     "totalPosts": 321,
     "visualizacoes": {
-      "valor": 1772,
-      "variacaoPct": -97.1
+      "valor": 1817,
+      "variacaoPct": -96.8
     },
     "alcance": {
-      "valor": 551,
-      "variacaoPct": -97.4
+      "valor": 553,
+      "variacaoPct": -97.1
     },
     "interacoes": {
       "valor": 45,
-      "variacaoPct": -79.2
+      "variacaoPct": -78.3
     },
     "cliquesLink": {
       "valor": 0,
       "variacaoPct": null
     },
-    "novosSeguidores30d": 31,
+    "novosSeguidores30d": 30,
     "historicoSeguidores": [
       {
-        "d": "2026-11-28",
-        "s": 2893
+        "d": "2026-11-29",
+        "s": 2892
       }
     ],
     "generoPct": {
@@ -12592,11 +12407,11 @@
     "faixasEtarias": [
       {
         "valor": "35-44",
-        "qtd": 1105
+        "qtd": 1103
       },
       {
         "valor": "45-54",
-        "qtd": 705
+        "qtd": 706
       },
       {
         "valor": "25-34",
@@ -12604,13 +12419,13 @@
       },
       {
         "valor": "55-64",
-        "qtd": 272
+        "qtd": 273
       }
     ],
     "cidades": [
       {
         "cidade": "Salvador, Bahia",
-        "pct": 62.7
+        "pct": 62.9
       },
       {
         "cidade": "Lauro de Freitas, Bahia",
@@ -12626,25 +12441,17 @@
       },
       {
         "cidade": "Camaçari, Bahia",
-        "pct": 1.1
+        "pct": 1
       }
     ],
-    "porFormato": [
-      {
-        "formato": "Carrossel",
-        "posts": 1,
-        "views": 143,
-        "alcance": 64,
-        "interacoes": 4
-      }
-    ],
-    "postsNoMes": 1,
+    "porFormato": [],
+    "postsNoMes": 0,
     "topPosts": [
       {
         "tipo": "Reel",
         "legenda": "Dia dos Pais com a MANDI 👦🏻👨🏻\nConectar gerações, inspirar os pequenos e fazer parte de",
         "link": "https://www.instagram.com/reel/DbdWHPcxLAS/",
-        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/759253502_18092747024387103_942788349973182161_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QFO0N9zqOZAQ7kNvwEed9lB&_nc_oc=AdpApCptHwcfE3zP14EWZdxsFFXRu8gJjhlxwToOzR4-YwVEldVB-4FAizwYixQJMjI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=mBi-gyfyxd7ySXnP6tNrdA&_nc_tpa=Q5bMBQK-cTr6_d2ZLuXWiMz3K8MLg7QDPS94s-0rf0vUpFmUp680aK9UmBIJ0K9Ec5AIKTHMXJtFalGRsQ&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUdHEgAwVxxRK9ojTB6zHi9TfFRx6ZrG6MGIcDLeYwcjw&oe=6B10FD06",
+        "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/759253502_18092747024387103_942788349973182161_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QFO0N9zqOZAQ7kNvwGa1nRl&_nc_oc=AdrYXsSMN6ki44nPuTCGfCKI43OfIMtTMzARm6RVnyARLundCAA_m3v9ct-mp--4Z-0&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=7cE4LnYCHVICOZnMOa_EMQ&_nc_tpa=Q5bMBQKf8N69e80K3c_5uaCKZtHcCUrW9q85yDBpX3etUL80ePEuPDWOhj-AIeyFYtOMidhumsjuotf6zA&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQX-kv7TKhqTBKKi68n3NxWjdac-KO9eeCaQsswNPgT6Jw&oe=6B124E86",
         "data": "2026-07-31",
         "views": 1875,
         "interacoes": 64
@@ -12653,7 +12460,7 @@
         "tipo": "Reel",
         "legenda": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥",
         "link": "https://www.instagram.com/reel/DblbqdVxWYJ/",
-        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/764844873_18093173435387103_2967572324917232530_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=G7mjOFUX4ccQ7kNvwE66N51&_nc_oc=AdoNn2e1-380L21bQqd3_9xZxroT68qzUmVdQ4dgvGk1En71Hti08cQ6n_GoEFvPCJE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=mBi-gyfyxd7ySXnP6tNrdA&_nc_tpa=Q5bMBQLQMyp1H4OFQaa3LVLiJImNYbwamM7Jtghn3Ows28f_oz0oLpgb5iGJLGDY6KSiY3dX7V0ttDHxTw&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUWUpIBK7VnT8MJ7OgP-IzVwxg-cpgb1rfMXoqlH1ZlpQ&oe=6B110125",
+        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/764844873_18093173435387103_2967572324917232530_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=G7mjOFUX4ccQ7kNvwEyV1RG&_nc_oc=AdrtkbYZb2jPG5OFs5sE66bHbEMy1WgLoH53caK2WL0y8pV3Lbc6Knzh3GucxsgzW80&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=7cE4LnYCHVICOZnMOa_EMQ&_nc_tpa=Q5bMBQJHqetcJ0MkElElmdq4NtPN31LE9zyk6eDzmhBpHVPt1AkoGveeleg66XWtvWb9zzVSgAaCsnET-g&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXel-a5HgHRo1gZ34CeWsp4FyZUYqOhN6vmeESaHojNVw&oe=6B1252A5",
         "data": "2026-08-03",
         "views": 901,
         "interacoes": 28
@@ -12662,7 +12469,7 @@
         "tipo": "Carrossel",
         "legenda": "A escolha certa para todos os dias. #useMANDI 💥",
         "link": "https://www.instagram.com/p/DcgUFttkWD5/",
-        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/785944620_18095520671387103_8809943797211470363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=D3D0pQ0WN6MQ7kNvwERrzAK&_nc_oc=AdrPISNsUHq8uP_PKx66rxsmTOhEw-ZmvSLv22TysydBPN-RuKIBgOgxRCdFYWqCROc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=mBi-gyfyxd7ySXnP6tNrdA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU_3fmeslalxMNSJIAoYfQidluY4HV6pbLpP7ExF9KMaw&oe=6B10E054",
+        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/785944620_18095520671387103_8809943797211470363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=D3D0pQ0WN6MQ7kNvwHg-xgw&_nc_oc=AdquI7CgWm1nmEw3uk3_QPUt9yptMfH-ejjqvidDb3kfZjI29zEoRLEss5EXfcHkyWY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=7cE4LnYCHVICOZnMOa_EMQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWDsCXQFsVJV3YDLpq0s81F5wuOHAxyTpGBULXiCOaNoA&oe=6B1231D4",
         "data": "2026-08-26",
         "views": 697,
         "interacoes": 7
@@ -12671,22 +12478,22 @@
         "tipo": "Carrossel",
         "legenda": "A nossa linha kids é perfeita para quem ama diversão! 🛝",
         "link": "https://www.instagram.com/p/Dc0_O5vEaXn/",
-        "thumb": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/791706561_18096357410387103_5320828151429830662_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dQVTLL78N10Q7kNvwFqf1-N&_nc_oc=AdoY8rXrNK-SxJ3MiXKEBTNhnxxmIXnFdVHGhzBRX0lfDopDZV8MAPBI3BK5xC3obbE&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=mBi-gyfyxd7ySXnP6tNrdA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU-jJm-zWdRVzIqNko9gYpfPW0uuvP3v5nQNGUxfLNaVA&oe=6B1104A1",
+        "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/791706561_18096357410387103_5320828151429830662_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dQVTLL78N10Q7kNvwG8limL&_nc_oc=AdrZGNLWQ-kLPeBKqI3xYXPBIPBnZEp8twYtg5-2GRMYYCEf0XK__QqKSfBsuCKo0Sc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=7cE4LnYCHVICOZnMOa_EMQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXsL6DdD0JkyZviovfzFF_d49uP8h4XuHLwZYMk6tIeOw&oe=6B125621",
         "data": "2026-09-03",
-        "views": 635,
+        "views": 636,
         "interacoes": 22
       },
       {
         "tipo": "Reel",
         "legenda": "20% DE DESCONTO NO SITE! 🔥\nJá foi aproveitar?\n\nAcesse clicando no link da bio.",
         "link": "https://www.instagram.com/reel/DbvY3-sxUlz/",
-        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/769130781_18093491603387103_3928212280162811944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mAIA4bK4TTAQ7kNvwFFVwkY&_nc_oc=AdpeFbqWBc7umlT2spoYjTZBrjNW5PjLsYqQ3P04m8WYUh71fuggDEk0gaV_NCB_5a0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=mBi-gyfyxd7ySXnP6tNrdA&_nc_tpa=Q5bMBQLUhvTf60spO0Bikk77YRetjHqjBQ_UuSAX31Oom2HEuRF3lC4Zf4D2g9UzzP_3t2ds6sw6vboHtA&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXxr8bavdWGB8Qg34O563jqTLIyeZxPJjPowbz64vgHfA&oe=6B10DF61",
+        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/769130781_18093491603387103_3928212280162811944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mAIA4bK4TTAQ7kNvwElHj4J&_nc_oc=AdoGPLu5m1Os_joLFdIm25jl9d-jjkBea21hz94RpPa8YxMjq9NwQ-BgcWRBaR4ygJE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=7cE4LnYCHVICOZnMOa_EMQ&_nc_tpa=Q5bMBQJluMxhy6_ROFFHUXWV_86mD5lDC1uzoWj7JiqzTN2Y150vyt9hEr01jT0FmCDR-Pw-RiwNBxQkqw&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVi8HTRkWYXtLKfIpwtX_SC737V5gPuzQpj0hrKDAAC4g&oe=6B1230E1",
         "data": "2026-08-07",
         "views": 596,
         "interacoes": 19
       }
     ],
-    "atualizadoEm": "2026-11-28T18:39:38.476Z"
+    "atualizadoEm": "2026-11-29T18:59:54.068Z"
   },
   "alerts": [
     {
@@ -12712,91 +12519,91 @@
   ],
   "insights": {
     "disponivel": true,
-    "geradoEm": "2026-11-28T18:41:16.379Z",
+    "geradoEm": "2026-11-29T19:01:16.569Z",
     "modelo": "claude-sonnet-5",
-    "diagnostico": "A loja fechou os últimos 30 dias com receita zerada (queda de 100% vs período anterior) e o Instagram orgânico despencou 97,1% em visualizações, enquanto R$151.588,70 seguem travados em 78 produtos parados e 3 variações campeãs estão à beira de zerar — faltam 27 dias até o Natal para reverter isso.",
+    "diagnostico": "A operação está zerada: 30 dias sem nenhuma venda, tráfego orgânico do Instagram despencando (-96,8% em visualizações) e R$151.588,70 presos em 78 produtos parados. Ao mesmo tempo, 3 variações que vendiam bem estão a 1-3 peças de zerar e 154 variações já estão zeradas bloqueando conversão, logo na véspera do Natal.",
     "acoes": [
       {
-        "titulo": "Lance a campanha de Natal com kit de camisetas paradas",
+        "titulo": "Lançar campanha de Natal 'Leve 3, Pague 2'",
         "prioridade": "alta",
         "categoria": "vendas",
-        "porque": "Faltam 27 dias até o Natal e há R$151.588,70 parados em 78 produtos que precisam girar agora.",
-        "como": "Crie o kit 'Presenteie em Dobro': 2 Camisetas Modal Tech (Creme, Verde Militar, Azul Celeste, Marrom, Sunset ou Alvorada) por R$139,90 (30% off) ou peça avulsa com 20% off, mais frete grátis acima de R$220. Divulgue via e-mail/WhatsApp para a base e Stories/Reels do Instagram a partir de hoje até 24/12. Texto pronto: '🎄 Presenteie em dobro! Leve 2 Camisetas MANDI por R$139,90 ou garanta frete grátis acima de R$220. Só até véspera de Natal. Corre no link da bio! #useMANDI'."
+        "porque": "Receita zerada nos últimos 30 dias e o Natal (25/12) é a maior data do trimestre ainda não ancorada em nenhuma campanha.",
+        "como": "Montar kit com os modelos parados Camiseta Pima Masc Branco, Camiseta Modal Tech Creme e Camiseta Modal Tech Verde Militar na mecânica 'leve 3, pague 2' (desconto efetivo de ~33%, compatível com giro de estoque parado) e frete grátis acima de R$250. Divulgar em Reels e Stories do Instagram e disparar para toda a base via e-mail/WhatsApp, rodando de 01/12 a 24/12. Texto pronto: \"🎄 Natal MANDI chegou! Leve 3 camisetas e pague só 2 – monte o kit perfeito pra presentear (ou se presentear 😉). Frete grátis acima de R$250. Só até 24/12 ou enquanto durar o estoque. Arrasta pro link da bio! 🔥\""
       },
       {
-        "titulo": "Liquide os 78 produtos parados com 40% off",
+        "titulo": "Repor urgente as 3 variações quase zeradas",
         "prioridade": "alta",
         "categoria": "estoque",
-        "porque": "R$151.588,70 parados, com destaque para a Camiseta Pima Masc Branco (63 un, R$9.443,70) e a Modal Tech Creme (57 un, R$6.834,30).",
-        "como": "Crie a coleção 'Liquidação de Fim de Ano' no site com até 40% off, compatível com a margem média assumida de 55%. Destaque as 10 peças do ranking de parados na vitrine principal e em Stories com contagem regressiva até 24/12, reforçando que é a última chance antes da troca de coleção."
+        "porque": "Camiseta Pima Fem Goiaba P (1 peça), Pima Masc Preto GG (2 peças) e Pima Azul Celeste GG (3 peças) venderam há menos de 60 dias e vão zerar antes do pico de Natal.",
+        "como": "Acionar o fornecedor hoje mesmo pedindo produção expressa com entrega até 10/12, priorizando esses três SKUs porque têm giro comprovado recente. Se o prazo de produção não encaixar, remanejar peças de outro canal/estoque físico para não perder venda certa na reta final de dezembro."
       },
       {
-        "titulo": "Reponha as 3 variações com estoque crítico",
+        "titulo": "Liquidar os 78 produtos parados com 40% off",
         "prioridade": "alta",
         "categoria": "estoque",
-        "porque": "Camiseta Pima Fem Goiaba P (1 un), Pima Masc Preto GG (2 un) e Pima Azul Celeste GG (3 un) vendiam até outubro e zeram antes do Natal.",
-        "como": "Abra o pedido de reposição com o fornecedor hoje, priorizando tamanho GG, com prazo de entrega de até 10 dias para chegar antes de 08/12. Até a reposição chegar, retire destaque dessas variações das campanhas ativas para não gerar frustração de compra sem estoque."
+        "porque": "R$151.588,70 estão parados há mais de 180 dias sem girar, travando caixa que poderia bancar a reposição de Natal.",
+        "como": "Criar aba 'Liquida Fim de Ano' no site com 40% off nos 10 produtos mais parados (Camiseta Pima Masc Branco, Modal Tech Creme, Verde Militar, Azul Celeste, Marrom, Pima Selva, Modal Tech Sunset e Alvorada, Pima Fem Verde Selva, Modal Tech Ametista), assumindo margem média de 55% — ainda sobra margem positiva no desconto. Destacar em Stories com contagem regressiva e disparar e-mail segmentado 'liquidação relâmpago' para a base inteira."
       },
       {
-        "titulo": "Suba o ticket médio com frete grátis acima de R$220",
+        "titulo": "Reabrir as 10 variações zeradas que vendiam",
         "prioridade": "media",
-        "categoria": "margem",
-        "porque": "Assumindo ticket médio histórico de R$150 (mês anterior de R$1.453,31 ≈ 10 pedidos), subir para R$220 no mesmo volume gera +R$700 sem gastar mais em aquisição.",
-        "como": "Configure a regra de frete grátis a partir de R$220 no checkout e comunique no banner do site e nos Stories de Natal. Combine com o kit de 2 peças da campanha de Natal para empurrar o valor do carrinho para cima do piso estabelecido."
+        "categoria": "estoque",
+        "porque": "Variações como Camiseta Algodão Premium Masc Branco G e Pima Fem Offwhite M venderam há apenas 57-59 dias e hoje não podem ser compradas.",
+        "como": "Repor até 12/12 as 10 variações zeradas com venda recente: Algodão Premium Masc Branco G, Off White G, Pima Fem Offwhite M, linha Verde Floresta (P/G/GG/XG) e Algodão Premium Infantil Branco 4 e Cinza 8/12. Reabrir no site assim que chegar, antes do pico de compra de Natal que começa em meados de dezembro."
       },
       {
-        "titulo": "Reative o Instagram com Reels no estilo que já funcionou",
+        "titulo": "Reativar base com cupom de recompra acima do ticket",
         "prioridade": "media",
         "categoria": "clientes",
-        "porque": "Visualizações caíram 97,1% (1.772) e alcance 97,4% (551) em 30 dias, mas o Reel de Dia dos Pais segue como recorde com 1.875 views.",
-        "como": "Grave 3 Reels de Natal no mesmo formato do post campeão (família/modelagem), postando um a cada 2-3 dias entre 29/11 e 12/12. Vista os modelos com as peças do kit de Natal e repita o CTA 'link na bio' do Reel de desconto que gerou cliques (596 views)."
+        "porque": "Zero clientes novos e zero recorrentes nos últimos 30 dias, mas recompra não custa aquisição — é a alavanca mais barata para reconstruir faturamento.",
+        "como": "Disparar via WhatsApp e e-mail para toda a base histórica um cupom de R$30 off em compras acima de R$180, válido até 24/12, empurrando o ticket médio para cima do praticado historicamente (assumindo cerca de R$150). Rodar junto com o frete grátis acima de R$250 da campanha de Natal para reforçar o aumento de ticket sem gastar mais em aquisição."
       }
     ],
     "cronograma": [
       {
-        "data": "2026-11-28",
-        "titulo": "Fechar oferta de Natal e separar peças do kit",
-        "detalhe": "Definir preço final do kit (R$139,90) e do frete grátis (R$220), separar peças das camisetas paradas para as fotos e vídeos."
-      },
-      {
         "data": "2026-11-29",
-        "titulo": "Gravar Reels de Natal com as peças do kit",
-        "detalhe": "Reproduzir o formato do Reel campeão de Dia dos Pais, vestindo modelos com as camisetas paradas que entram no kit."
+        "titulo": "Acionar fornecedor para reposição urgente",
+        "detalhe": "Pedir produção expressa das 3 variações quase zeradas e das 10 variações zeradas com venda recente, com prazo até 10-12/12."
       },
       {
         "data": "2026-11-30",
-        "titulo": "Subir banners de Natal e ativar frete grátis",
-        "detalhe": "Publicar banner do kit no site, ativar regra de frete grátis acima de R$220 e abrir pedido de reposição das 3 variações críticas (Goiaba P, Preto GG, Azul Celeste GG)."
+        "titulo": "Montar banners do Natal e da liquidação",
+        "detalhe": "Produzir criativos do kit 'leve 3, pague 2' e da aba 'Liquida Fim de Ano' com os produtos já definidos."
       },
       {
         "data": "2026-12-01",
-        "titulo": "Disparar e-mail/WhatsApp da campanha de Natal",
-        "detalhe": "Enviar para toda a base o texto pronto do kit 'Presenteie em Dobro' com link direto para a coleção de Natal."
+        "titulo": "Subir campanha de Natal e aba de liquidação",
+        "detalhe": "Publicar banners no site, postar Reels/Stories no Instagram e ativar o frete grátis acima de R$250."
       },
       {
-        "data": "2026-12-03",
-        "titulo": "Postar primeiro Reel de Natal e iniciar Stories diários",
-        "detalhe": "Subir o Reel gravado e manter Stories diários com contagem regressiva até o Natal."
+        "data": "2026-12-02",
+        "titulo": "Disparar e-mail/WhatsApp para toda a base",
+        "detalhe": "Enviar o cupom de reativação de R$30 off acima de R$180 junto com a divulgação do kit de Natal."
       },
       {
         "data": "2026-12-05",
-        "titulo": "Checar giro do kit e status da reposição",
-        "detalhe": "Revisar vendas do kit de Natal, confirmar se a reposição das 3 variações críticas está a caminho e ajustar estoque exposto no site."
+        "titulo": "Conferir chegada das 3 variações repostas",
+        "detalhe": "Checar se Pima Goiaba P, Pima Preto GG e Pima Azul Celeste GG já estão disponíveis no site."
       },
       {
         "data": "2026-12-08",
-        "titulo": "Lançar liquidação dos 78 produtos parados (40% off)",
-        "detalhe": "Ativar a coleção 'Liquidação de Fim de Ano' no site e divulgar via Stories e e-mail, reforçando as 10 peças do ranking de parados."
+        "titulo": "Revisar giro da liquidação dos 78 parados",
+        "detalhe": "Medir quantas peças já saíram com os 40% off e decidir se aumenta o desconto nos itens mais parados."
       },
       {
         "data": "2026-12-10",
-        "titulo": "Disparar lembrete de frete grátis e liquidação",
-        "detalhe": "Novo disparo para a base e Stories reforçando 'últimos dias para chegar no Natal' com frete grátis e peças da liquidação."
+        "titulo": "Checar reposição das 10 variações zeradas",
+        "detalhe": "Confirmar que a linha Algodão Premium e Pima Fem Offwhite já voltaram a vender no site."
       },
       {
         "data": "2026-12-12",
-        "titulo": "Revisar resultados e decidir extensão da liquidação",
-        "detalhe": "Avaliar vendas, ticket médio e giro de estoque das duas semanas; decidir se a liquidação segue até a véspera do Natal."
+        "titulo": "Segundo disparo: 'faltam 13 dias para o Natal'",
+        "detalhe": "Reforçar o kit leve 3 pague 2 e o frete grátis para quem ainda não comprou, via e-mail/WhatsApp."
+      },
+      {
+        "data": "2026-12-13",
+        "titulo": "Revisar vendas, ticket médio e recompra",
+        "detalhe": "Avaliar os números da campanha até aqui e decidir reforço de estoque para a reta final até 24/12."
       }
     ]
   }
