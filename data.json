@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-02T08:26:05.361Z",
+  "updatedAt": "2026-12-03T13:03:50.843Z",
   "defaultPeriod": "30d",
   "defaultRevenueMode": "confirmed",
   "periodsByMode": {
     "total": {
       "7d": {
         "period": {
-          "start": "2026-11-25",
-          "end": "2026-12-02"
+          "start": "2026-11-26",
+          "end": "2026-12-03"
         },
         "kpis": {
           "revenue": {
@@ -50,8 +50,8 @@
       },
       "30d": {
         "period": {
-          "start": "2026-11-02",
-          "end": "2026-12-02"
+          "start": "2026-11-03",
+          "end": "2026-12-03"
         },
         "kpis": {
           "revenue": {
@@ -94,28 +94,24 @@
       },
       "90d": {
         "period": {
-          "start": "2026-09-03",
-          "end": "2026-12-02"
+          "start": "2026-09-04",
+          "end": "2026-12-03"
         },
         "kpis": {
           "revenue": {
-            "value": 883.81,
+            "value": 579.5,
             "changePct": null
           },
           "orders": {
-            "value": 5,
+            "value": 4,
             "changePct": null
           },
           "aov": {
-            "value": 176.76,
+            "value": 144.88,
             "changePct": null
           }
         },
         "revenueSeries": [
-          {
-            "date": "2026-10-03",
-            "revenue": 304.31
-          },
           {
             "date": "2026-10-10",
             "revenue": 279.7
@@ -131,99 +127,99 @@
         ],
         "topProducts": [
           {
-            "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
-            "revenue": 259.8,
-            "pct": 29.4,
-            "units": 4,
-            "marginPct": 69.2
-          },
-          {
-            "name": "CAMISETA ALGODÃO PREMIUM - MASC - BRANCO",
-            "revenue": 159.8,
-            "pct": 18.1,
-            "units": 2,
-            "marginPct": 75
-          },
-          {
             "name": "CAMISETA PIMA - MASC - GOIABA",
             "revenue": 149.9,
-            "pct": 17,
+            "pct": 25.9,
             "units": 1,
             "marginPct": 74.6
           },
           {
             "name": "CAMISETA MODAL TECH - MASC - MARINHO",
             "revenue": 119.9,
-            "pct": 13.6,
+            "pct": 20.7,
             "units": 1,
             "marginPct": 79.1
           },
           {
             "name": "CAMISETA MODAL TECH | BRANCO",
             "revenue": 119.9,
-            "pct": 13.6,
+            "pct": 20.7,
             "units": 1,
             "marginPct": 79.1
+          },
+          {
+            "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
+            "revenue": 100,
+            "pct": 17.3,
+            "units": 2,
+            "marginPct": 60
+          },
+          {
+            "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
+            "revenue": 79.9,
+            "pct": 13.8,
+            "units": 1,
+            "marginPct": 75
           }
         ],
         "topProductsByUnits": [
           {
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
-            "units": 4,
-            "revenue": 259.8,
-            "pct": 36.4
-          },
-          {
-            "name": "CAMISETA ALGODÃO PREMIUM - MASC - BRANCO",
             "units": 2,
-            "revenue": 159.8,
-            "pct": 18.2
+            "revenue": 100,
+            "pct": 33.3
           },
           {
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
             "units": 1,
             "revenue": 79.9,
-            "pct": 9.1
+            "pct": 16.7
           },
           {
             "name": "CAMISETA MODAL TECH - MASC - MARINHO",
             "units": 1,
             "revenue": 119.9,
-            "pct": 9.1
+            "pct": 16.7
           },
           {
             "name": "CAMISETA PIMA - MASC - GOIABA",
             "units": 1,
             "revenue": 149.9,
-            "pct": 9.1
+            "pct": 16.7
+          },
+          {
+            "name": "CAMISETA MODAL TECH | BRANCO",
+            "units": 1,
+            "revenue": 119.9,
+            "pct": 16.7
           }
         ],
         "margin": {
-          "overallMarginPct": 74.4,
-          "grossProfit": 721.1,
+          "overallMarginPct": 74,
+          "grossProfit": 421.6,
           "costCoveragePct": 100,
           "breakdown": {
-            "grossSales": 1028.9,
+            "grossSales": 629.4,
             "discounts": 59.8,
-            "netSales": 969.1,
-            "cost": 248,
-            "profit": 721.1
+            "netSales": 569.6,
+            "cost": 148,
+            "profit": 421.6
           }
         },
         "customers": {
-          "newCustomers": 5,
+          "newCustomers": 4,
           "returningCustomers": 0,
           "recompraPct": 0
         },
         "inventoryStats": {
-          "coverageDays": 15603,
-          "turnoverRate": 0.01
+          "coverageDays": 28605,
+          "turnoverRate": 0
         }
       },
       "current_month": {
         "period": {
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         "kpis": {
           "revenue": {
@@ -312,8 +308,8 @@
     "confirmed": {
       "7d": {
         "period": {
-          "start": "2026-11-25",
-          "end": "2026-12-02"
+          "start": "2026-11-26",
+          "end": "2026-12-03"
         },
         "kpis": {
           "revenue": {
@@ -356,8 +352,8 @@
       },
       "30d": {
         "period": {
-          "start": "2026-11-02",
-          "end": "2026-12-02"
+          "start": "2026-11-03",
+          "end": "2026-12-03"
         },
         "kpis": {
           "revenue": {
@@ -400,28 +396,24 @@
       },
       "90d": {
         "period": {
-          "start": "2026-09-03",
-          "end": "2026-12-02"
+          "start": "2026-09-04",
+          "end": "2026-12-03"
         },
         "kpis": {
           "revenue": {
-            "value": 883.81,
+            "value": 579.5,
             "changePct": null
           },
           "orders": {
-            "value": 5,
+            "value": 4,
             "changePct": null
           },
           "aov": {
-            "value": 176.76,
+            "value": 144.88,
             "changePct": null
           }
         },
         "revenueSeries": [
-          {
-            "date": "2026-10-03",
-            "revenue": 304.31
-          },
           {
             "date": "2026-10-10",
             "revenue": 279.7
@@ -437,99 +429,99 @@
         ],
         "topProducts": [
           {
-            "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
-            "revenue": 259.8,
-            "pct": 29.4,
-            "units": 4,
-            "marginPct": 69.2
-          },
-          {
-            "name": "CAMISETA ALGODÃO PREMIUM - MASC - BRANCO",
-            "revenue": 159.8,
-            "pct": 18.1,
-            "units": 2,
-            "marginPct": 75
-          },
-          {
             "name": "CAMISETA PIMA - MASC - GOIABA",
             "revenue": 149.9,
-            "pct": 17,
+            "pct": 25.9,
             "units": 1,
             "marginPct": 74.6
           },
           {
             "name": "CAMISETA MODAL TECH - MASC - MARINHO",
             "revenue": 119.9,
-            "pct": 13.6,
+            "pct": 20.7,
             "units": 1,
             "marginPct": 79.1
           },
           {
             "name": "CAMISETA MODAL TECH | BRANCO",
             "revenue": 119.9,
-            "pct": 13.6,
+            "pct": 20.7,
             "units": 1,
             "marginPct": 79.1
+          },
+          {
+            "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
+            "revenue": 100,
+            "pct": 17.3,
+            "units": 2,
+            "marginPct": 60
+          },
+          {
+            "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
+            "revenue": 79.9,
+            "pct": 13.8,
+            "units": 1,
+            "marginPct": 75
           }
         ],
         "topProductsByUnits": [
           {
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
-            "units": 4,
-            "revenue": 259.8,
-            "pct": 36.4
-          },
-          {
-            "name": "CAMISETA ALGODÃO PREMIUM - MASC - BRANCO",
             "units": 2,
-            "revenue": 159.8,
-            "pct": 18.2
+            "revenue": 100,
+            "pct": 33.3
           },
           {
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
             "units": 1,
             "revenue": 79.9,
-            "pct": 9.1
+            "pct": 16.7
           },
           {
             "name": "CAMISETA MODAL TECH - MASC - MARINHO",
             "units": 1,
             "revenue": 119.9,
-            "pct": 9.1
+            "pct": 16.7
           },
           {
             "name": "CAMISETA PIMA - MASC - GOIABA",
             "units": 1,
             "revenue": 149.9,
-            "pct": 9.1
+            "pct": 16.7
+          },
+          {
+            "name": "CAMISETA MODAL TECH | BRANCO",
+            "units": 1,
+            "revenue": 119.9,
+            "pct": 16.7
           }
         ],
         "margin": {
-          "overallMarginPct": 74.4,
-          "grossProfit": 721.1,
+          "overallMarginPct": 74,
+          "grossProfit": 421.6,
           "costCoveragePct": 100,
           "breakdown": {
-            "grossSales": 1028.9,
+            "grossSales": 629.4,
             "discounts": 59.8,
-            "netSales": 969.1,
-            "cost": 248,
-            "profit": 721.1
+            "netSales": 569.6,
+            "cost": 148,
+            "profit": 421.6
           }
         },
         "customers": {
-          "newCustomers": 5,
+          "newCustomers": 4,
           "returningCustomers": 0,
           "recompraPct": 0
         },
         "inventoryStats": {
-          "coverageDays": 15603,
-          "turnoverRate": 0.01
+          "coverageDays": 28605,
+          "turnoverRate": 0
         }
       },
       "current_month": {
         "period": {
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         "kpis": {
           "revenue": {
@@ -619,8 +611,8 @@
   "periods": {
     "7d": {
       "period": {
-        "start": "2026-11-25",
-        "end": "2026-12-02"
+        "start": "2026-11-26",
+        "end": "2026-12-03"
       },
       "kpis": {
         "revenue": {
@@ -663,8 +655,8 @@
     },
     "30d": {
       "period": {
-        "start": "2026-11-02",
-        "end": "2026-12-02"
+        "start": "2026-11-03",
+        "end": "2026-12-03"
       },
       "kpis": {
         "revenue": {
@@ -707,28 +699,24 @@
     },
     "90d": {
       "period": {
-        "start": "2026-09-03",
-        "end": "2026-12-02"
+        "start": "2026-09-04",
+        "end": "2026-12-03"
       },
       "kpis": {
         "revenue": {
-          "value": 883.81,
+          "value": 579.5,
           "changePct": null
         },
         "orders": {
-          "value": 5,
+          "value": 4,
           "changePct": null
         },
         "aov": {
-          "value": 176.76,
+          "value": 144.88,
           "changePct": null
         }
       },
       "revenueSeries": [
-        {
-          "date": "2026-10-03",
-          "revenue": 304.31
-        },
         {
           "date": "2026-10-10",
           "revenue": 279.7
@@ -744,99 +732,99 @@
       ],
       "topProducts": [
         {
-          "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
-          "revenue": 259.8,
-          "pct": 29.4,
-          "units": 4,
-          "marginPct": 69.2
-        },
-        {
-          "name": "CAMISETA ALGODÃO PREMIUM - MASC - BRANCO",
-          "revenue": 159.8,
-          "pct": 18.1,
-          "units": 2,
-          "marginPct": 75
-        },
-        {
           "name": "CAMISETA PIMA - MASC - GOIABA",
           "revenue": 149.9,
-          "pct": 17,
+          "pct": 25.9,
           "units": 1,
           "marginPct": 74.6
         },
         {
           "name": "CAMISETA MODAL TECH - MASC - MARINHO",
           "revenue": 119.9,
-          "pct": 13.6,
+          "pct": 20.7,
           "units": 1,
           "marginPct": 79.1
         },
         {
           "name": "CAMISETA MODAL TECH | BRANCO",
           "revenue": 119.9,
-          "pct": 13.6,
+          "pct": 20.7,
           "units": 1,
           "marginPct": 79.1
+        },
+        {
+          "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
+          "revenue": 100,
+          "pct": 17.3,
+          "units": 2,
+          "marginPct": 60
+        },
+        {
+          "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
+          "revenue": 79.9,
+          "pct": 13.8,
+          "units": 1,
+          "marginPct": 75
         }
       ],
       "topProductsByUnits": [
         {
           "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
-          "units": 4,
-          "revenue": 259.8,
-          "pct": 36.4
-        },
-        {
-          "name": "CAMISETA ALGODÃO PREMIUM - MASC - BRANCO",
           "units": 2,
-          "revenue": 159.8,
-          "pct": 18.2
+          "revenue": 100,
+          "pct": 33.3
         },
         {
           "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
           "units": 1,
           "revenue": 79.9,
-          "pct": 9.1
+          "pct": 16.7
         },
         {
           "name": "CAMISETA MODAL TECH - MASC - MARINHO",
           "units": 1,
           "revenue": 119.9,
-          "pct": 9.1
+          "pct": 16.7
         },
         {
           "name": "CAMISETA PIMA - MASC - GOIABA",
           "units": 1,
           "revenue": 149.9,
-          "pct": 9.1
+          "pct": 16.7
+        },
+        {
+          "name": "CAMISETA MODAL TECH | BRANCO",
+          "units": 1,
+          "revenue": 119.9,
+          "pct": 16.7
         }
       ],
       "margin": {
-        "overallMarginPct": 74.4,
-        "grossProfit": 721.1,
+        "overallMarginPct": 74,
+        "grossProfit": 421.6,
         "costCoveragePct": 100,
         "breakdown": {
-          "grossSales": 1028.9,
+          "grossSales": 629.4,
           "discounts": 59.8,
-          "netSales": 969.1,
-          "cost": 248,
-          "profit": 721.1
+          "netSales": 569.6,
+          "cost": 148,
+          "profit": 421.6
         }
       },
       "customers": {
-        "newCustomers": 5,
+        "newCustomers": 4,
         "returningCustomers": 0,
         "recompraPct": 0
       },
       "inventoryStats": {
-        "coverageDays": 15603,
-        "turnoverRate": 0.01
+        "coverageDays": 28605,
+        "turnoverRate": 0
       }
     },
     "current_month": {
       "period": {
         "start": "2026-12-01",
-        "end": "2026-12-02"
+        "end": "2026-12-03"
       },
       "kpis": {
         "revenue": {
@@ -1000,36 +988,6 @@
           "c": 25
         }
       ]
-    },
-    {
-      "d": "2026-10-03T07:52:57-03:00",
-      "t": 304.31,
-      "p": 1,
-      "c": "9982889623809",
-      "r": 0,
-      "li": [
-        {
-          "n": "CAMISETA ALGODÃO PREMIUM - MASC - OFF WHITE",
-          "v": 79.9,
-          "g": 79.9,
-          "q": 1,
-          "c": 20
-        },
-        {
-          "n": "CAMISETA ALGODÃO PREMIUM - MASC - BRANCO",
-          "v": 159.8,
-          "g": 159.8,
-          "q": 2,
-          "c": 20
-        },
-        {
-          "n": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
-          "v": 159.8,
-          "g": 159.8,
-          "q": 2,
-          "c": 20
-        }
-      ]
     }
   ],
   "customersMap": {
@@ -1048,10 +1006,6 @@
     "10008757371137": {
       "nome": "Marcelo J.",
       "email": "ma****************@gmail.com"
-    },
-    "9982889623809": {
-      "nome": "Ricardo B.",
-      "email": "ri************@hotmail.com"
     }
   },
   "metas": {
@@ -1059,42 +1013,8 @@
   },
   "checkout": {
     "disponivel": true,
-    "desde": "2026-09-03",
+    "desde": "2026-09-04",
     "abandonedFlat": [
-      {
-        "d": "2026-09-03T17:59:33-03:00",
-        "t": 419.4,
-        "li": [
-          {
-            "n": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
-            "q": 1
-          },
-          {
-            "n": "CAMISETA ALGODÃO PREMIUM - INF - VERDE OLIVA",
-            "q": 1
-          },
-          {
-            "n": "CAMISETA ALGODÃO PREMIUM - INF - PRETO",
-            "q": 1
-          },
-          {
-            "n": "CAMISETA ALGODÃO PREMIUM - INF - CREME",
-            "q": 1
-          },
-          {
-            "n": "CAMISETA ALGODÃO PREMIUM - MASC - OFF WHITE",
-            "q": 1
-          },
-          {
-            "n": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
-            "q": 1
-          },
-          {
-            "n": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
-            "q": 1
-          }
-        ]
-      },
       {
         "d": "2026-09-04T11:13:30-03:00",
         "t": 149.9,
@@ -1504,9 +1424,9 @@
   },
   "inventory": {
     "totalUnits": 1907,
-    "stalledSkuCount": 300,
-    "stalledUnits": 1834,
-    "stalledValue": 205096.6,
+    "stalledSkuCount": 301,
+    "stalledUnits": 1842,
+    "stalledValue": 205735.8,
     "stockoutSkuCount": 154,
     "lowStockThreshold": 3,
     "lowStockCount": 0,
@@ -2416,6 +2336,16 @@
         "produto": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
         "variacao": "Dark Blue Grey / GG",
         "sku": "434",
+        "preco": 79.9,
+        "ultimaVenda": null,
+        "diasSemVender": null,
+        "qtd": 8,
+        "valorParado": 639.2
+      },
+      {
+        "produto": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
+        "variacao": "Preto / G",
+        "sku": "112",
         "preco": 79.9,
         "ultimaVenda": null,
         "diasSemVender": null,
@@ -4513,8 +4443,8 @@
         "valorParado": 59.9
       }
     ],
-    "productStalledCount": 83,
-    "productStalledValue": 185433.4,
+    "productStalledCount": 85,
+    "productStalledValue": 186631.9,
     "productStalledList": [
       {
         "produto": "CAMISETA MODAL TECH | PRETO",
@@ -4973,6 +4903,14 @@
         "diasSemVender": null
       },
       {
+        "produto": "CAMISETA ALGODÃO PREMIUM - MASC - BRANCO",
+        "variacoes": 5,
+        "qtd": 11,
+        "valorParado": 878.9,
+        "ultimaVenda": null,
+        "diasSemVender": null
+      },
+      {
         "produto": "CAMISETA PIMA | FEMININA | PRETO",
         "variacoes": 4,
         "qtd": 5,
@@ -5093,6 +5031,14 @@
         "diasSemVender": null
       },
       {
+        "produto": "CAMISETA ALGODÃO PREMIUM - MASC - OFF WHITE",
+        "variacoes": 5,
+        "qtd": 4,
+        "valorParado": 319.6,
+        "ultimaVenda": null,
+        "diasSemVender": null
+      },
+      {
         "produto": "CAMISETA MODAL TECH - INF - AMETISTA",
         "variacoes": 6,
         "qtd": 4,
@@ -5182,24 +5128,6 @@
       }
     ],
     "stockoutList": [
-      {
-        "produto": "CAMISETA ALGODÃO PREMIUM - MASC - BRANCO",
-        "variacao": "Branco / G",
-        "sku": "128",
-        "preco": 79.9,
-        "ultimaVenda": "2026-10-03",
-        "diasSemVender": 59,
-        "qtd": 0
-      },
-      {
-        "produto": "CAMISETA ALGODÃO PREMIUM - MASC - OFF WHITE",
-        "variacao": "Off White / G",
-        "sku": "415",
-        "preco": 79.9,
-        "ultimaVenda": "2026-10-03",
-        "diasSemVender": 59,
-        "qtd": 0
-      },
       {
         "produto": "CAMISETA ALGODÃO PREMIUM -  MASC  - VERDE FLORESTA",
         "variacao": "P / Verde Floresta",
@@ -5435,6 +5363,15 @@
         "qtd": 0
       },
       {
+        "produto": "CAMISETA ALGODÃO PREMIUM - MASC - BRANCO",
+        "variacao": "Branco / G",
+        "sku": "128",
+        "preco": 79.9,
+        "ultimaVenda": null,
+        "diasSemVender": null,
+        "qtd": 0
+      },
+      {
         "produto": "CAMISETA ALGODÃO PREMIUM - MASC - BRANCO TALCO",
         "variacao": "P / Talco",
         "sku": "712",
@@ -5591,6 +5528,15 @@
         "produto": "CAMISETA ALGODÃO PREMIUM - MASC - OFF WHITE",
         "variacao": "Off White / M",
         "sku": "414",
+        "preco": 79.9,
+        "ultimaVenda": null,
+        "diasSemVender": null,
+        "qtd": 0
+      },
+      {
+        "produto": "CAMISETA ALGODÃO PREMIUM - MASC - OFF WHITE",
+        "variacao": "Off White / G",
+        "sku": "415",
         "preco": 79.9,
         "ultimaVenda": null,
         "diasSemVender": null,
@@ -6605,14 +6551,6 @@
   },
   "marketing": {
     "dailyAds": [
-      {
-        "date": "2026-08-04",
-        "spend": 33.31,
-        "metaRevenue": 359,
-        "purchases": 1,
-        "impressions": 2957,
-        "clicks": 89
-      },
       {
         "date": "2026-08-05",
         "spend": 127.86,
@@ -9719,7 +9657,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Seu dia em Salvador, com mais conforto 2026-10-14-1c5df13c001a61c17ef9bbcf6837819d",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/850927307_1532281361998261_4076501326451793094_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=MglZjJYx8TUQ7kNvwEpnlMy&_nc_oc=AdqH_n1cFG0X3F517Z8Sx5_LOlEF2tSkDHqD6sQ8LLQr2eM1XbNdU3_axbx7BZocT3I&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQKBDT_rcfOVT3fDcSeQNq-ANarFg4Lf-IvAdxXpHRt_XkhQpencbSFTuFVrgjXg-9BCZiD6NjKkaQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWtXJQk3ab5ULtWXTeepyInpVtWlmbNBefY955FkAS96Q&oe=6B15A13F"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/850927307_1532281361998261_4076501326451793094_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=GGOaiuQwll4Q7kNvwHXEUic&_nc_oc=AdqlIhE9Sqv6Ba52b0CquSIHtxzK8uVMMcF1yRMtLDus715c48agS6KcIFoOxDUzEF8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQLKkm8SNGZb-FrziRPsGYexPOqlDyXZAAywZBH6kBkKVpbpjWu3S_F2A2e6IRXfpgOjuZiryQpCSg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXcXbgkBXv5YMrllFlqfHdVVisx5FUyCaeDGKxoFZtamw&oe=6B172AFF"
       },
       {
         "id": "120251454345770345",
@@ -9728,7 +9666,7 @@
         "campaignId": "120251454345820345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-14-66b2e7622a14171b28d63fedb47fd63b",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/838902865_1609599383435207_1642980736391843681_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Lwv8srMAbrYQ7kNvwF2ls-R&_nc_oc=AdpOr6c1sSoNa_iHN_RfHUjctsqSlKj_FeiIFJmDX0ZXpxeeZe3g8JE7hNjVkwH45Ys&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQKWMFfgwhFJvS3coD1datKd3hZFP-iB20dszkmPU3koytZvOqZp0s86vn6Ta0M7ji841I4PX4NxOg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQU8R007SZkr3tOv3G1UNnpOAJFvZ57y8n1DE3fR37JS2g&oe=6B15B5A3"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/838902865_1609599383435207_1642980736391843681_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ElHxSvHvNrIQ7kNvwFphT4B&_nc_oc=AdqJmh6kRiCAg9TjUZVDyqRZDxFmYMVd5Y6LFU-dHlKrj2XLoIVy99nu24jFYQLupkk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQJV3vA2BjVZl45AXqXZyPiLt0vK-AA-x969nMphTEWlSvCNiiPoOtPexUSf_2DismBQbtcgGRBrUw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUHX0PQ-_sE21AXqCvuUMa787Xaz1Bk93D607U9Q5Wp-Q&oe=6B173F63"
       },
       {
         "id": "120251453933580345",
@@ -9737,7 +9675,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥 2026-10-13-a6fe26d6306bff777159d0d9036c9c62",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0VfMRUWXgZkQ7kNvwG3lN3E&_nc_oc=AdpHxwHa60TyCpcxtmD-0YToGgYw-Ob7otxCSJJGrV9ONBFwfK2jOnvojriT3eIJDL8&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQKqfC8mIp3iKfAsTNQ8i1ywgKcKD0WVjJUSxsLW4dBBkInNZ5PPebcbFu-3JlCksH7-o9BmT2HZ-g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQVJDNZpGPAgXIKkwdatMWP2pHitCesxgiFb1J7mOq2mHA&oe=6B15C323"
+        "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0VfMRUWXgZkQ7kNvwHCUjkA&_nc_oc=AdqBtxeZnkhvuqC_SVzP5bgxI-a2nNM4M9cSKXoZdm9jNu03tuPR-oX4veiyztjGA2E&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQKwFzb5cbs-3eCNlszPkSv3wEsqkVrPHscVWoMayk_E-B7VlG0l9qkt8hCfnj7k78WP5RJddXC8bg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQW_Zug-pOSdFdbchlr_0pM-j900nmwgBi0EGADKu1B6Jg&oe=6B174CE3"
       },
       {
         "id": "120251454345760345",
@@ -9746,7 +9684,7 @@
         "campaignId": "120251454345820345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Para todos os lugares, nós temos uma MANDI perfeita para você! ⚡️ 2026-10-13-4fc2619c4f865455599aa09e42bd8bfb",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8iwpY0zGJ6cQ7kNvwHWUdYn&_nc_oc=AdqDxSOvB86c3K8ySkuSIhTUv20K87C9CtpJ6LX93iBHvYOZxlkVx9FDCEPHE0DduZs&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQK6Kz51L3d-3jCkGuyUxFcB0EpC1rBJRuBPvFO3XBfgdlFsGgAvFcAX4vBVOKKPEfM8GwvDs1LcVw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQW96x08uCRTRbwXfZHRqHGYVmWT6St0GQJyM4QSWLLt0w&oe=6B15AFC8"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8iwpY0zGJ6cQ7kNvwFa2aFN&_nc_oc=AdqKjkt2Ek5ppb3GR9uwymlxE6kw5AX0aS_cuSFGMzgopizX2khYY0GgY055pL1Kxss&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQL9B_PW7zPZB0NAUU_BqG6mk08lS_FTkBM8Y3O8SkP4yF_5pBda7PJ2RkB-04N8RqqRXpNrIgrqqQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQVGkKJypEYxeTh6_3GXL__relCiKGZ9w_RsVjW2W5AvnQ&oe=6B173988"
       },
       {
         "id": "120251453933560345",
@@ -9755,7 +9693,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Vestir bem em qualquer lugar? 2026-10-13-370c1197c882a8c3ae5776c0c531f2d8",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=6g34_vSz51UQ7kNvwEvjnmF&_nc_oc=AdqU_wW1fwBgjvidhRE7Yfbub48ytAV4MeI_2sHDZ_heHiFaQemJ0oZKGVjTBAOg5QQ&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQKDccWBN5dVJAQH_noJOYIm4psoIJvqu-bRuFoT0wLBJlNyCfS5aPQM-9X7XRaDMZmHBCEpHmEyfg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUP5oBUr0P5V6-A5cC41zzA0ivZLd3DqTFjwprIRzhIBA&oe=6B159727"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=g12ajVw7B_oQ7kNvwGhTOwU&_nc_oc=Adpt5nSzj6iEOm9qVkztaXW3wo2P6DbPRstyv8zNp--F5XdFUBQTwtB04p5dxdzR00k&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQKk3zZF4dQ3ZHkB3BYEAwdKYCjrN94BmyIAq-x7lzzSZ4zFma0m8QanXJHsKwaSevtt60_chm2g6A&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXYO146d90yYGGsjeJfTM1T6MpJ3PBWh9OMA3VNmZVQ2A&oe=6B1720E7"
       },
       {
         "id": "120251454345800345",
@@ -9764,7 +9702,7 @@
         "campaignId": "120251454345820345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Vestir bem em qualquer lugar? 2026-10-13-370c1197c882a8c3ae5776c0c531f2d8",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=6g34_vSz51UQ7kNvwEvjnmF&_nc_oc=AdqU_wW1fwBgjvidhRE7Yfbub48ytAV4MeI_2sHDZ_heHiFaQemJ0oZKGVjTBAOg5QQ&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQKDccWBN5dVJAQH_noJOYIm4psoIJvqu-bRuFoT0wLBJlNyCfS5aPQM-9X7XRaDMZmHBCEpHmEyfg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUP5oBUr0P5V6-A5cC41zzA0ivZLd3DqTFjwprIRzhIBA&oe=6B159727"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=g12ajVw7B_oQ7kNvwGhTOwU&_nc_oc=Adpt5nSzj6iEOm9qVkztaXW3wo2P6DbPRstyv8zNp--F5XdFUBQTwtB04p5dxdzR00k&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQKk3zZF4dQ3ZHkB3BYEAwdKYCjrN94BmyIAq-x7lzzSZ4zFma0m8QanXJHsKwaSevtt60_chm2g6A&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXYO146d90yYGGsjeJfTM1T6MpJ3PBWh9OMA3VNmZVQ2A&oe=6B1720E7"
       },
       {
         "id": "120251454345780345",
@@ -9773,7 +9711,7 @@
         "campaignId": "120251454345820345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-14-9af8ca2480086137a2a80bb738fb70dc",
-        "thumb": "https://scontent-atl3-2.xx.fbcdn.net/v/t15.5256-10/839164455_1421294883532515_728141379252146546_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QvJwRSL3KdkQ7kNvwFOroND&_nc_oc=AdpPgsgPQvk2WvYLX8AWEoFr0Srhw7_WN8JqjKDPBdRSGs2K-N36ebcremXrhfpzUoM&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQImjuY4cmkQdfj6-3RIwl7M3HkIks1YX8x9eD9HbRsbm0o9OxGc50fPJ4m59FaA1NKzSz4rIUPbSA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQX78bxrbkVRERRZ4p7cxpBPMI7DAbikTZ3y40MAQMKL2A&oe=6B15B55C"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/839164455_1421294883532515_728141379252146546_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=mbsijvS9XwcQ7kNvwFc_Oul&_nc_oc=AdqLBglIyU9qmvsHDqp83t-rUwgIyBlr5LC8BXp24iSrT-fkHjt1lTHD864rMAP1YDU&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQIMhxrbHL8nJvYZbiOnlc0a1MlS14xX410_zOjxf3DS_5P_4e0KUfq9twapjAKw3xYsqM7nL14ixw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWf992VvDcQeoCjUkf4sXrFKzABKzSkXsZBRmOD7G4cMA&oe=6B173F1C"
       },
       {
         "id": "120251454345790345",
@@ -9782,7 +9720,7 @@
         "campaignId": "120251454345820345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥 2026-10-13-a6fe26d6306bff777159d0d9036c9c62",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0VfMRUWXgZkQ7kNvwG3lN3E&_nc_oc=AdpHxwHa60TyCpcxtmD-0YToGgYw-Ob7otxCSJJGrV9ONBFwfK2jOnvojriT3eIJDL8&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQKqfC8mIp3iKfAsTNQ8i1ywgKcKD0WVjJUSxsLW4dBBkInNZ5PPebcbFu-3JlCksH7-o9BmT2HZ-g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQVJDNZpGPAgXIKkwdatMWP2pHitCesxgiFb1J7mOq2mHA&oe=6B15C323"
+        "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0VfMRUWXgZkQ7kNvwHCUjkA&_nc_oc=AdqBtxeZnkhvuqC_SVzP5bgxI-a2nNM4M9cSKXoZdm9jNu03tuPR-oX4veiyztjGA2E&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQKwFzb5cbs-3eCNlszPkSv3wEsqkVrPHscVWoMayk_E-B7VlG0l9qkt8hCfnj7k78WP5RJddXC8bg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQW_Zug-pOSdFdbchlr_0pM-j900nmwgBi0EGADKu1B6Jg&oe=6B174CE3"
       },
       {
         "id": "120251453933540345",
@@ -9791,7 +9729,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Para todos os lugares, nós temos uma MANDI perfeita para você! ⚡️ 2026-10-13-4fc2619c4f865455599aa09e42bd8bfb",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8iwpY0zGJ6cQ7kNvwHWUdYn&_nc_oc=AdqDxSOvB86c3K8ySkuSIhTUv20K87C9CtpJ6LX93iBHvYOZxlkVx9FDCEPHE0DduZs&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQK6Kz51L3d-3jCkGuyUxFcB0EpC1rBJRuBPvFO3XBfgdlFsGgAvFcAX4vBVOKKPEfM8GwvDs1LcVw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQW96x08uCRTRbwXfZHRqHGYVmWT6St0GQJyM4QSWLLt0w&oe=6B15AFC8"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8iwpY0zGJ6cQ7kNvwFa2aFN&_nc_oc=AdqKjkt2Ek5ppb3GR9uwymlxE6kw5AX0aS_cuSFGMzgopizX2khYY0GgY055pL1Kxss&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQL9B_PW7zPZB0NAUU_BqG6mk08lS_FTkBM8Y3O8SkP4yF_5pBda7PJ2RkB-04N8RqqRXpNrIgrqqQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQVGkKJypEYxeTh6_3GXL__relCiKGZ9w_RsVjW2W5AvnQ&oe=6B173988"
       },
       {
         "id": "120251453939740345",
@@ -9800,7 +9738,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Leveza para a rotina em Salvador 2026-10-14-376f46d2c8b722870b18eb8df13cbf67",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/847570956_1132859432429581_1854895910338893313_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=T_YJMZmTiccQ7kNvwGHyBCl&_nc_oc=AdrcBnIskR0_mcHf6nAarOoqh3GxkNKnlNNjA9IBcE747s3zpiwoTornGbV6Iu0aR-w&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQL-ygQp-A6uMA2ttlAS3tC_MS0e7OwcEmiOaYMEjzWNs_H4ZioN3nH2HBCerY489Cmhz66mtk4Xtw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQU5z3bliZI10Gv1Ecbb_bO2RwFKgWBiI0ryeSRInE_zSg&oe=6B15C3C5"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/847570956_1132859432429581_1854895910338893313_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0CQmDPBWCt8Q7kNvwFNG-zu&_nc_oc=AdqeppL-aFy0lyV9R6EQi1ZhkN04EjPlGxJDBT7JfGYR-SqrCnwEmKuFp4sFnQyU9Cc&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQIIj1i0LeOpIb7Salzf67HqktX7KQdHx4kfTO3cmSA362rQXD63NwXq305DcCjJTw-pb3FfE60crA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUiQrTAd-Lfn59dV_C0k6XzQbV_4DlOrspnxnf97FrmdQ&oe=6B174D85"
       },
       {
         "id": "120251454024230345",
@@ -9809,7 +9747,7 @@
         "campaignId": "120251453933550345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "{{product.name}}{{product.price strip_zeros}} 2026-10-14-88c55824a050f3868d52b8652571b2f0",
-        "thumb": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.2147-6/75341531_494485104475166_2751028116179648512_n.png?_nc_cat=1&ccb=1-7&_nc_ohc=ph5B7V35648Q7kNvwGVB-Yu&_nc_oc=AdprA3eKYljSAQnb3fY8IcXaAuF90Ha2Q12LQZ6BT8eQm1cxYDTbjMksdGHmLJc2EMM&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQI4K-Xs79eSVmWT14JPN6wD8Ciz3GAlEOkJTqSx1oWfGbGJJdb5oY9yWVeloKR5ar48OzVVLcOLaw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=39b8c1&_nc_sid=58080a&oh=00_AQVIGKnoppS-JBF8HHw1GdE3E170ik0WuN2aGVQ_Q-FS7A&oe=6B15A544"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.2147-6/75341531_494485104475166_2751028116179648512_n.png?_nc_cat=1&ccb=1-7&_nc_ohc=6KELezJZ8xMQ7kNvwG93zA6&_nc_oc=Adog3NhECWlHZHc5RjTzO7Wb4JW2b5Qd850ea8hn3xZkBF7-Pao6-e8bcds59tnx8_I&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQKNJ_qV3CSk-ghyoKMgat8HlHaRQV1dCSr_Dg9-joUzs7FVzl800xid9Nl1Re0Vn0RMXqAZvVo91Q&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=39b8c1&_nc_sid=58080a&oh=00_AQV5kP1MEi6mDXQVX98ZrJ52QRhPSGVLpri9HS4yZhjS4w&oe=6B172F04"
       },
       {
         "id": "120251136345120345",
@@ -9818,7 +9756,7 @@
         "campaignId": "120251136301990345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Para todos os lugares, nós temos uma MANDI perfeita para você! ⚡️ 2026-10-13-4fc2619c4f865455599aa09e42bd8bfb",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8iwpY0zGJ6cQ7kNvwHWUdYn&_nc_oc=AdqDxSOvB86c3K8ySkuSIhTUv20K87C9CtpJ6LX93iBHvYOZxlkVx9FDCEPHE0DduZs&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQK6Kz51L3d-3jCkGuyUxFcB0EpC1rBJRuBPvFO3XBfgdlFsGgAvFcAX4vBVOKKPEfM8GwvDs1LcVw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQW96x08uCRTRbwXfZHRqHGYVmWT6St0GQJyM4QSWLLt0w&oe=6B15AFC8"
+        "thumb": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8iwpY0zGJ6cQ7kNvwFa2aFN&_nc_oc=AdqKjkt2Ek5ppb3GR9uwymlxE6kw5AX0aS_cuSFGMzgopizX2khYY0GgY055pL1Kxss&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQL9B_PW7zPZB0NAUU_BqG6mk08lS_FTkBM8Y3O8SkP4yF_5pBda7PJ2RkB-04N8RqqRXpNrIgrqqQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQVGkKJypEYxeTh6_3GXL__relCiKGZ9w_RsVjW2W5AvnQ&oe=6B173988"
       },
       {
         "id": "120251136345110345",
@@ -9827,7 +9765,7 @@
         "campaignId": "120251136301990345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "Vestir bem em qualquer lugar? 2026-10-13-370c1197c882a8c3ae5776c0c531f2d8",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=6g34_vSz51UQ7kNvwEvjnmF&_nc_oc=AdqU_wW1fwBgjvidhRE7Yfbub48ytAV4MeI_2sHDZ_heHiFaQemJ0oZKGVjTBAOg5QQ&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQKDccWBN5dVJAQH_noJOYIm4psoIJvqu-bRuFoT0wLBJlNyCfS5aPQM-9X7XRaDMZmHBCEpHmEyfg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUP5oBUr0P5V6-A5cC41zzA0ivZLd3DqTFjwprIRzhIBA&oe=6B159727"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=g12ajVw7B_oQ7kNvwGhTOwU&_nc_oc=Adpt5nSzj6iEOm9qVkztaXW3wo2P6DbPRstyv8zNp--F5XdFUBQTwtB04p5dxdzR00k&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQKk3zZF4dQ3ZHkB3BYEAwdKYCjrN94BmyIAq-x7lzzSZ4zFma0m8QanXJHsKwaSevtt60_chm2g6A&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXYO146d90yYGGsjeJfTM1T6MpJ3PBWh9OMA3VNmZVQ2A&oe=6B1720E7"
       },
       {
         "id": "120251136345130345",
@@ -9836,7 +9774,7 @@
         "campaignId": "120251136301990345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥 2026-10-13-a6fe26d6306bff777159d0d9036c9c62",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0VfMRUWXgZkQ7kNvwG3lN3E&_nc_oc=AdpHxwHa60TyCpcxtmD-0YToGgYw-Ob7otxCSJJGrV9ONBFwfK2jOnvojriT3eIJDL8&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQKqfC8mIp3iKfAsTNQ8i1ywgKcKD0WVjJUSxsLW4dBBkInNZ5PPebcbFu-3JlCksH7-o9BmT2HZ-g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQVJDNZpGPAgXIKkwdatMWP2pHitCesxgiFb1J7mOq2mHA&oe=6B15C323"
+        "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=0VfMRUWXgZkQ7kNvwHCUjkA&_nc_oc=AdqBtxeZnkhvuqC_SVzP5bgxI-a2nNM4M9cSKXoZdm9jNu03tuPR-oX4veiyztjGA2E&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQKwFzb5cbs-3eCNlszPkSv3wEsqkVrPHscVWoMayk_E-B7VlG0l9qkt8hCfnj7k78WP5RJddXC8bg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQW_Zug-pOSdFdbchlr_0pM-j900nmwgBi0EGADKu1B6Jg&oe=6B174CE3"
       },
       {
         "id": "120251350038990345",
@@ -9845,7 +9783,7 @@
         "campaignId": "120251350039020345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-07-c499fa9ab2b28c8834dd229225b1b6ce",
-        "thumb": "https://scontent-atl3-2.xx.fbcdn.net/v/t15.5256-10/839164455_1421294883532515_728141379252146546_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QvJwRSL3KdkQ7kNvwFOroND&_nc_oc=AdpPgsgPQvk2WvYLX8AWEoFr0Srhw7_WN8JqjKDPBdRSGs2K-N36ebcremXrhfpzUoM&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQKxs8hT19NUH6QMx0F4Ra_pUJ3eM02j42Jq9-jzCGyIqNgshiGmrDB4iHw6vw9C3jvjs1dMS6tOmA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVFQ8HfHFwxq3gZGmoA9vh29rFCZ51x0Ii2uYciiFLIiw&oe=6B15B55C"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/839164455_1421294883532515_728141379252146546_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=mbsijvS9XwcQ7kNvwFc_Oul&_nc_oc=AdqLBglIyU9qmvsHDqp83t-rUwgIyBlr5LC8BXp24iSrT-fkHjt1lTHD864rMAP1YDU&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQJZS0sZxDVJsOv1l7tHaZNxZ45NEOrsCeq6VQQMg2iXyFmn2pme8rNhk0F_hUCYN9qpDSTR-Focgg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWfdWDiVJQLq6-hgDXLzC2zDNzm8ynyF1TAB_qUvb4Mkg&oe=6B173F1C"
       },
       {
         "id": "120251350138260345",
@@ -9854,7 +9792,7 @@
         "campaignId": "120251350039020345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-07-44bc7f767706a18542544d9a2c694782",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/840420309_2923205434723980_6173888088205147271_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8nfDe2gRK2oQ7kNvwGoEbp6&_nc_oc=AdqhD-7RXJ-Xo4c-_D9ztQBgXwMq3CrMoozUwY_RhKaefLUXQ9WTfEZjBe6UNFM7_po&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQLFSpNs4a0Zm_ktCiD_-2ONYf5AAXpqddizd4fXF5yJ9Lbv0sOpbmfz8OmAOHq1WE6ZLHovjv98hg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWIYPPE5iUAprY_8Ou5ootnmyP1IIJYlUNGASUlkSrmkA&oe=6B1596AE"
+        "thumb": "https://scontent-iad3-1.xx.fbcdn.net/v/t15.5256-10/840420309_2923205434723980_6173888088205147271_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=yCFoHW8BgnIQ7kNvwGXs_G7&_nc_oc=Adohi0L1fsjRGL6kkWosrBWM631okmZ9RhnfoG5miHaFilg-DsZNmIuHNFEasDb8O9Y&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQJjTMMCrPU6pfa3x6iBikZieTIPN9scqFadgQTPlnzhD1UtoOcOW5Eimg8eLJEKrfxxPwnZqyy03Q&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUG58LTiZ8ps5l3cfF4mdok-j8dsTPUoL9p5Fa5JWOxsA&oe=6B17206E"
       },
       {
         "id": "120251350138270345",
@@ -9863,46 +9801,10 @@
         "campaignId": "120251350039020345",
         "status": "CAMPAIGN_PAUSED",
         "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-07-f1900277eb5d4a4bd141a39e620595ee",
-        "thumb": "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/838902865_1609599383435207_1642980736391843681_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Lwv8srMAbrYQ7kNvwF2ls-R&_nc_oc=AdpOr6c1sSoNa_iHN_RfHUjctsqSlKj_FeiIFJmDX0ZXpxeeZe3g8JE7hNjVkwH45Ys&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=8sHGHAS8denQywNymG_6Yg&_nc_tpa=Q5bMBQIb1BVthDQE5UZjBFlldGwAb0r8qK9r4d-BsROR90cdoiQL3aom5o-VU717FxUO_wD9SbtdZ_9G1g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQXMl5DpB69g-MzjwZJO6uLL63VrHc8gDQb9YgVq8xYa-A&oe=6B15B5A3"
+        "thumb": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/838902865_1609599383435207_1642980736391843681_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ElHxSvHvNrIQ7kNvwFphT4B&_nc_oc=AdqJmh6kRiCAg9TjUZVDyqRZDxFmYMVd5Y6LFU-dHlKrj2XLoIVy99nu24jFYQLupkk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=nWiNzCgYiJ38l5YPcHp3pg&_nc_tpa=Q5bMBQKXQfuUbXrVo_dVsvSfyLTH8IAwZJlZnvxaSIqT9Sx0_QN5s4IxP4zVq100Oj8WSL8i42iDh26lPQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQW5kZArJaNxPyXag3-6V75cPxTMkiopWD8TS-HWSNayTw&oe=6B173F63"
       }
     ],
     "dailyByCampaign": [
-      {
-        "d": "2026-08-04",
-        "id": "120235277482860345",
-        "s": 7.16,
-        "v": 0,
-        "c": 0,
-        "i": 450,
-        "k": 4
-      },
-      {
-        "d": "2026-08-04",
-        "id": "120246852085820345",
-        "s": 2.74,
-        "v": 0,
-        "c": 0,
-        "i": 1567,
-        "k": 66
-      },
-      {
-        "d": "2026-08-04",
-        "id": "120246974598140345",
-        "s": 13.87,
-        "v": 0,
-        "c": 0,
-        "i": 544,
-        "k": 13
-      },
-      {
-        "d": "2026-08-04",
-        "id": "120249782298130345",
-        "s": 9.54,
-        "v": 359,
-        "c": 1,
-        "i": 396,
-        "k": 6
-      },
       {
         "d": "2026-08-05",
         "id": "120235277482860345",
@@ -10491,51 +10393,6 @@
     ],
     "dailyByAdset": [
       {
-        "d": "2026-08-04",
-        "id": "120235277482880345",
-        "s": 7.16,
-        "v": 0,
-        "c": 0,
-        "i": 450,
-        "k": 4
-      },
-      {
-        "d": "2026-08-04",
-        "id": "120246867973920345",
-        "s": 0.02,
-        "v": 0,
-        "c": 0,
-        "i": 6,
-        "k": 0
-      },
-      {
-        "d": "2026-08-04",
-        "id": "120248255091030345",
-        "s": 13.87,
-        "v": 0,
-        "c": 0,
-        "i": 544,
-        "k": 13
-      },
-      {
-        "d": "2026-08-04",
-        "id": "120249782298100345",
-        "s": 9.54,
-        "v": 359,
-        "c": 1,
-        "i": 396,
-        "k": 6
-      },
-      {
-        "d": "2026-08-04",
-        "id": "120249792971140345",
-        "s": 2.72,
-        "v": 0,
-        "c": 0,
-        "i": 1561,
-        "k": 66
-      },
-      {
         "d": "2026-08-05",
         "id": "120235277482880345",
         "s": 33.32,
@@ -11123,42 +10980,6 @@
     ],
     "dailyByAd": [
       {
-        "d": "2026-10-03",
-        "id": "120251136302200345",
-        "s": 52.32,
-        "v": 0,
-        "c": 0,
-        "i": 1983,
-        "k": 29
-      },
-      {
-        "d": "2026-10-03",
-        "id": "120251136345110345",
-        "s": 4.13,
-        "v": 0,
-        "c": 0,
-        "i": 176,
-        "k": 3
-      },
-      {
-        "d": "2026-10-03",
-        "id": "120251136345120345",
-        "s": 20.98,
-        "v": 304.31,
-        "c": 1,
-        "i": 1220,
-        "k": 6
-      },
-      {
-        "d": "2026-10-03",
-        "id": "120251136345130345",
-        "s": 4.34,
-        "v": 0,
-        "c": 0,
-        "i": 60,
-        "k": 0
-      },
-      {
         "d": "2026-10-04",
         "id": "120251136302200345",
         "s": 59.61,
@@ -11681,8 +11502,8 @@
         "k": 1
       }
     ],
-    "updatedAt": "2026-12-02T08:26:09.496Z",
-    "historyStart": "2026-08-04",
+    "updatedAt": "2026-12-03T13:03:53.932Z",
+    "historyStart": "2026-08-05",
     "spend": 0,
     "roas": null,
     "cac": null
@@ -11690,29 +11511,29 @@
   "instagram": {
     "disponivel": true,
     "username": "soumandi.br",
-    "seguidores": 2891,
+    "seguidores": 2892,
     "totalPosts": 321,
     "visualizacoes": {
-      "valor": 1727,
-      "variacaoPct": -96.1
+      "valor": 1695,
+      "variacaoPct": -95.8
     },
     "alcance": {
-      "valor": 551,
+      "valor": 538,
       "variacaoPct": -96.8
     },
     "interacoes": {
       "valor": 45,
-      "variacaoPct": -75
+      "variacaoPct": -74.6
     },
     "cliquesLink": {
       "valor": 0,
       "variacaoPct": null
     },
-    "novosSeguidores30d": 29,
+    "novosSeguidores30d": 26,
     "historicoSeguidores": [
       {
-        "d": "2026-12-02",
-        "s": 2891
+        "d": "2026-12-03",
+        "s": 2892
       }
     ],
     "generoPct": {
@@ -11722,11 +11543,11 @@
     "faixasEtarias": [
       {
         "valor": "35-44",
-        "qtd": 1102
+        "qtd": 1103
       },
       {
         "valor": "45-54",
-        "qtd": 707
+        "qtd": 706
       },
       {
         "valor": "25-34",
@@ -11744,7 +11565,7 @@
       },
       {
         "cidade": "Lauro de Freitas, Bahia",
-        "pct": 3.9
+        "pct": 4
       },
       {
         "cidade": "São Paulo, São Paulo (state)",
@@ -11766,7 +11587,7 @@
         "tipo": "Reel",
         "legenda": "Dia dos Pais com a MANDI 👦🏻👨🏻\nConectar gerações, inspirar os pequenos e fazer parte de",
         "link": "https://www.instagram.com/reel/DbdWHPcxLAS/",
-        "thumb": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/759253502_18092747024387103_942788349973182161_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=vt1gB2DxgGIQ7kNvwEEBbkD&_nc_oc=AdoyCk3qL607n_VF4LLJeRssBmLnlWpDB1bGmE7uFs5UyhrGLP2YXQ_wufdnnLKBrAM&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pXIy82N9p6DiXvca3y7wgA&_nc_tpa=Q5bMBQLn0J_FWvCE2pUxWTmsASP2rZ5eWswkIso7OfR5Y8ZWqrk6GHG4xrkanwrOMryjdS03lq4mmUNi5A&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXJY0r0JAqPVmHptgvHcjJuAd75ULvtzOegXnIDtvqfnA&oe=6B159A46",
+        "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/759253502_18092747024387103_942788349973182161_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=vt1gB2DxgGIQ7kNvwFqKjOx&_nc_oc=AdqbDSlgUinUqSZth3Sl_o1zH1Gy_B5slY03Thd2naXUUqGZOVbQI22wEQq2dEUOlt4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=z5dWRdt_78pad07vkAK1vQ&_nc_tpa=Q5bMBQJUCm1t7dTrId4tQK9d8KP3HxbGtxSHMGmJzc-YH3u95DkFR0wTuZu1HkNR1bz8jEoDQVvhQqMl9A&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUNDKvsn1PK5WCkrY2N_ojIY7Mf76V9XMpEiYKIZzlr4Q&oe=6B172406",
         "data": "2026-07-31",
         "views": 1875,
         "interacoes": 64
@@ -11775,7 +11596,7 @@
         "tipo": "Reel",
         "legenda": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥",
         "link": "https://www.instagram.com/reel/DblbqdVxWYJ/",
-        "thumb": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/764844873_18093173435387103_2967572324917232530_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2MjeCWjt49gQ7kNvwE0sG0U&_nc_oc=AdogtcqXlG_uOIoZv_OEkLR7mvcnJ2hfUmt9aHkiv-ASBYdRK-D8HfKTnfyVCZnPPiU&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pXIy82N9p6DiXvca3y7wgA&_nc_tpa=Q5bMBQK3smIc7W4HTrgZbkGJJQ2WfMZr4dkZaabXP5Xnf2jn9ZpLN8OeiHo744Icj0BcgGvJ9vXBktTb4w&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWTNNX1k937gEbw_5ZLvVgsuct68Kq2WmVq4_bu1aMIxg&oe=6B159E65",
+        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/764844873_18093173435387103_2967572324917232530_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=nRjCGEUYNucQ7kNvwHhqJDg&_nc_oc=Adr20d_Gw5e-90LVgQr3oAUkmKBpnBq-kFFdrwD2-wIDcjPp0l3JTDhHWOnE5AyNCjY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=z5dWRdt_78pad07vkAK1vQ&_nc_tpa=Q5bMBQJcekdmOW38_K20lCUlHcaJuGR_6B7G5BRIJEI6HA6iKqebqltnlvIapCR50yRildVIrW7gkqyLWw&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVG2xe1E4Y0-UNoYHDt1ctumN2D2go2p2tzXstDJhHJHw&oe=6B172825",
         "data": "2026-08-03",
         "views": 901,
         "interacoes": 28
@@ -11784,7 +11605,7 @@
         "tipo": "Carrossel",
         "legenda": "A escolha certa para todos os dias. #useMANDI 💥",
         "link": "https://www.instagram.com/p/DcgUFttkWD5/",
-        "thumb": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/785944620_18095520671387103_8809943797211470363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ckxI46qoD3AQ7kNvwFmEZLN&_nc_oc=AdoHVjdB8Q6Lda6lrJqmYv6hBzyzftSeFBYJlvyuGzj0J9zP67fqrNtTcDWvo1HTQzg&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pXIy82N9p6DiXvca3y7wgA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXA_8Ogs-jprfk0ziUy79y-Y2KUY9oorr9ZW2PYq8nlvg&oe=6B15B5D4",
+        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/785944620_18095520671387103_8809943797211470363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hO6fhdISqPAQ7kNvwFH-zOR&_nc_oc=AdqUhrVXkB_rE90S6QFfi5TYMpslizIlNEDCDcCd0Qpqv3_mj0XwYCZD_qvPmP2wyok&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=z5dWRdt_78pad07vkAK1vQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXNOivFvNHiVrV2AFCFKnwWy2H4-_a4vt8jPEl-AZKvXg&oe=6B173F94",
         "data": "2026-08-26",
         "views": 697,
         "interacoes": 7
@@ -11793,7 +11614,7 @@
         "tipo": "Carrossel",
         "legenda": "A nossa linha kids é perfeita para quem ama diversão! 🛝",
         "link": "https://www.instagram.com/p/Dc0_O5vEaXn/",
-        "thumb": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/791706561_18096357410387103_5320828151429830662_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=v8xKDYCs9VYQ7kNvwGdN_O7&_nc_oc=AdqQZT7rxh5dADLFlz6g49dAfu3gmgR1o3pi5ZZ8uP6Aeb-VDw2NMZ0gegxSL-Ws62g&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pXIy82N9p6DiXvca3y7wgA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWQ3S3RCOOPZqYo6fanEpqBM7B6dCuvXiwzoAOzk_PK4g&oe=6B15A1E1",
+        "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/791706561_18096357410387103_5320828151429830662_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=v8xKDYCs9VYQ7kNvwEbi834&_nc_oc=AdpRL7dQP3ZmmQjhomWalzKynZMph0J4hUD6PnKvcllp1CUKzKlb_ACunZVMVgc7b_Q&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=z5dWRdt_78pad07vkAK1vQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXWCL67_1OfTDGJ07vK771I3w9UmBvfanr7U9M_vDWgsQ&oe=6B172BA1",
         "data": "2026-09-03",
         "views": 636,
         "interacoes": 22
@@ -11802,13 +11623,13 @@
         "tipo": "Reel",
         "legenda": "20% DE DESCONTO NO SITE! 🔥\nJá foi aproveitar?\n\nAcesse clicando no link da bio.",
         "link": "https://www.instagram.com/reel/DbvY3-sxUlz/",
-        "thumb": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/769130781_18093491603387103_3928212280162811944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bO5ZUmMQnaoQ7kNvwGQadUT&_nc_oc=AdoeoGpiHd9Vu919dUnzoLZjUNqqmUlT5EiEgj3LG-tg21DUhS6NCtqeTS-pZd1f2fI&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pXIy82N9p6DiXvca3y7wgA&_nc_tpa=Q5bMBQLKfQkxS151dixYEL9Sl77jISxDISYT_sgYGMrG7QZnVZ3OgL8nRKJp-qBnOnP4Cz3kqL6m91xsWg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVn_OBKXCdW0gAS2Ta_cGsZenYgxfqnokrmJsKKw_RDzg&oe=6B15B4E1",
+        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/769130781_18093491603387103_3928212280162811944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VarnsFSbc1oQ7kNvwHKTLF2&_nc_oc=AdpfeOboGrIDQW45a78avpcBYbln2AcreGUczekBP6b14s55q6_MhIrVDxcmCfntxvM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=z5dWRdt_78pad07vkAK1vQ&_nc_tpa=Q5bMBQLqBnxqxwLIvxdArwxa1K2Ty9xXvbnegZZGJWavLc4AeotzGTOgmsV3B-dafSoh4TJOAGGswnskmQ&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXYzb7ypfEFRYxhpTI6HWgMMyaLBGDcOPYzkq-7DQrETg&oe=6B173EA1",
         "data": "2026-08-07",
         "views": 596,
         "interacoes": 19
       }
     ],
-    "atualizadoEm": "2026-12-02T08:27:06.211Z"
+    "atualizadoEm": "2026-12-03T13:04:54.331Z"
   },
   "alerts": [
     {
@@ -11821,7 +11642,7 @@
     },
     {
       "type": "warning",
-      "text": "83 produto(s) sem vender nenhuma variação há mais de 180 dias — R$ 185.433,40 parados. Candidatos a promoção."
+      "text": "85 produto(s) sem vender nenhuma variação há mais de 180 dias — R$ 186.631,90 parados. Candidatos a promoção."
     },
     {
       "type": "warning",
@@ -11829,7 +11650,98 @@
     }
   ],
   "insights": {
-    "disponivel": false,
-    "motivo": "Falha ao gerar: JSON inválido na resposta (Expected ',' or '}' after property value in JSON at position 5202 (line 47 column 27)). Fim do texto: \"...o\": \"Disparar cupom VOLTOU15 para a base\", \"detalhe\": \"Enviar e-mai"
+    "disponivel": true,
+    "geradoEm": "2026-12-03T13:06:23.763Z",
+    "modelo": "claude-sonnet-5",
+    "diagnostico": "A loja está há 30 dias sem registrar nenhuma venda, pedido ou ticket médio, o que é estatisticamente incompatível com uma operação ativa e aponta para uma falha estrutural no checkout ou no rastreamento, não apenas falta de demanda. Paralelo a isso, R$186.631,90 estão parados em 85 produtos e o alcance orgânico do Instagram caiu 96,8% no período, agravando o problema.",
+    "acoes": [
+      {
+        "titulo": "Testar e destravar o fluxo de compra hoje",
+        "prioridade": "alta",
+        "categoria": "checkout",
+        "porque": "Zero vendas e zero pedidos em 30 dias consecutivos é um padrão impossível para uma loja ativa com 2.892 seguidores e tráfego registrado.",
+        "como": "Faça uma compra teste completa em mobile Android, iPhone e desktop, usando Pix, cartão e boleto, do clique no link da bio até a confirmação de pagamento. Confira se o domínio e o SSL estão ativos, se o gateway de pagamento está integrado e se o evento de 'purchase' está disparando no pixel/Analytics. Só retome qualquer divulgação paga ou orgânica depois de confirmar que uma venda real fecha de ponta a ponta."
+      },
+      {
+        "titulo": "Lançar campanha de Natal com produtos parados",
+        "prioridade": "alta",
+        "categoria": "vendas",
+        "porque": "O Natal é a próxima data comercial e a loja tem R$186.631,90 parados que podem virar caixa se entrarem como protagonistas da oferta.",
+        "como": "Tema 'Natal MANDI: presente bom é presente que combina' — oferta de compre 2 camisetas e ganhe 25% off, ou frete grátis acima de R$299, usando como carro-chefe a CAMISETA MODAL TECH PRETO, a CAMISETA PIMA MASC PRETO e a CAMISETA PIMA MASC BRANCO. Divulgue em Stories e Reels (formato que já performou, como o Reel do Dia dos Pais com 1.875 views) e dispare para a base via e-mail/WhatsApp. Texto pronto: \"🎄 Natal chegando e o presente perfeito tá na MANDI! Compre 2 peças e ganhe 25% OFF, ou frete grátis acima de R$299. Garanta até dia 20/12 para chegar no Natal. Corre no link da bio! 🎁\". Essa oferta substitui a mecânica de compre-2-leve-20% testada em 05/08, que não vendeu nada no lançamento — ajuste é no checkout, não na oferta."
+      },
+      {
+        "titulo": "Liquidar os 85 produtos parados com 40% off",
+        "prioridade": "alta",
+        "categoria": "estoque",
+        "porque": "R$186.631,90 estão parados há mais de 180 dias em 85 produtos, com destaque para as 136 peças da CAMISETA MODAL TECH PRETO (R$16.306,40 parados).",
+        "como": "Assumindo margem bruta média de 55%, aplique 40% de desconto nos top 10 produtos parados (MODAL TECH PRETO, PIMA PRETO, PIMA BRANCO, MODAL TECH CREME, entre outros) e crie a categoria 'Última Chamada de 2026' no site. Destaque em Stories fixados com contagem regressiva até 24/12, reforçando que é a última oportunidade do ano para essas cores e tamanhos."
+      },
+      {
+        "titulo": "Repor grades zeradas da linha Algodão Premium",
+        "prioridade": "media",
+        "categoria": "estoque",
+        "porque": "A CAMISETA ALGODÃO PREMIUM MASC VERDE FLORESTA está com os 4 tamanhos (P, G, GG, XG) zerados e a linha INF tem 6 variações zeradas que vendiam, perdendo venda com produto ainda ativo no site.",
+        "como": "Acione o fornecedor hoje e exija reposição em até 10 dias úteis, priorizando a grade completa de Verde Floresta e as cores Branco, Cinza e Off White da linha infantil. Enquanto o estoque não chega, coloque 'chegando em breve, garanta o seu' na página do produto para não perder a visita gerada pelo tráfego orgânico."
+      },
+      {
+        "titulo": "Subir ticket médio com frete grátis e kit duplo",
+        "prioridade": "media",
+        "categoria": "margem",
+        "porque": "O ticket médio do mês anterior foi R$579,50; elevar o mínimo de frete grátis para R$299 empurra o cliente a levar 2 peças sem gastar um real a mais em aquisição.",
+        "como": "Configure frete grátis acima de R$299 no site e destaque isso em todos os banners da campanha de Natal. Crie o kit 'Presente Duplo': uma camiseta PIMA (giro) + uma MODAL TECH (parada) por preço fixo com 10% de desconto sobre a soma — isso escoa estoque parado e aumenta o valor do pedido na mesma visita."
+      }
+    ],
+    "cronograma": [
+      {
+        "data": "2026-12-03",
+        "titulo": "Testar fluxo de compra completo hoje",
+        "detalhe": "Simular compra em 3 dispositivos com Pix, cartão e boleto; checar gateway, SSL e pixel de purchase."
+      },
+      {
+        "data": "2026-12-04",
+        "titulo": "Corrigir falha encontrada e revalidar venda",
+        "detalhe": "Ajustar o que travou o checkout e repetir a compra teste até confirmar pagamento aprovado de ponta a ponta."
+      },
+      {
+        "data": "2026-12-05",
+        "titulo": "Subir banners de Natal e disparar para a base",
+        "detalhe": "Publicar banners no site e Instagram, enviar e-mail/WhatsApp com a oferta de 25% off ou frete grátis acima de R$299."
+      },
+      {
+        "data": "2026-12-06",
+        "titulo": "Ativar frete grátis R$299 e kit Presente Duplo",
+        "detalhe": "Configurar regra de frete no site e subir a página do kit combinando PIMA com MODAL TECH."
+      },
+      {
+        "data": "2026-12-08",
+        "titulo": "Acionar fornecedor para repor grades zeradas",
+        "detalhe": "Cobrar prazo de 10 dias úteis para Verde Floresta (P/G/GG/XG) e cores da linha infantil."
+      },
+      {
+        "data": "2026-12-10",
+        "titulo": "Lançar Última Chamada com 40% off nos parados",
+        "detalhe": "Subir categoria no site e fixar Stories com contagem regressiva até 24/12."
+      },
+      {
+        "data": "2026-12-12",
+        "titulo": "Revisar giro da campanha e dos criativos",
+        "detalhe": "Comparar vendas da campanha de Natal e da liquidação; priorizar formato Reel, que teve mais views no orgânico."
+      },
+      {
+        "data": "2026-12-15",
+        "titulo": "Checar chegada da reposição de estoque",
+        "detalhe": "Confirmar recebimento das grades e disponibilizar no site assim que chegarem."
+      },
+      {
+        "data": "2026-12-20",
+        "titulo": "Push final pré-Natal com prazo de entrega",
+        "detalhe": "Reforçar nos Stories e WhatsApp que é o último dia para comprar e receber até 25/12."
+      },
+      {
+        "data": "2026-12-24",
+        "titulo": "Fechar balanço da campanha e da liquidação",
+        "detalhe": "Levantar receita gerada, peças liquidadas e decidir o que repetir no Ano Novo."
+      }
+    ]
   }
 }
