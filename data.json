@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-14T02:18:58.133Z",
+  "updatedAt": "2026-12-15T08:13:06.362Z",
   "defaultPeriod": "30d",
   "defaultRevenueMode": "confirmed",
   "periodsByMode": {
     "total": {
       "7d": {
         "period": {
-          "start": "2026-12-07",
-          "end": "2026-12-14"
+          "start": "2026-12-08",
+          "end": "2026-12-15"
         },
         "kpis": {
           "revenue": {
@@ -50,8 +50,8 @@
       },
       "30d": {
         "period": {
-          "start": "2026-11-14",
-          "end": "2026-12-14"
+          "start": "2026-11-15",
+          "end": "2026-12-15"
         },
         "kpis": {
           "revenue": {
@@ -94,28 +94,24 @@
       },
       "90d": {
         "period": {
-          "start": "2026-09-15",
-          "end": "2026-12-14"
+          "start": "2026-09-16",
+          "end": "2026-12-15"
         },
         "kpis": {
           "revenue": {
-            "value": 299.8,
+            "value": 179.9,
             "changePct": null
           },
           "orders": {
-            "value": 2,
+            "value": 1,
             "changePct": null
           },
           "aov": {
-            "value": 149.9,
+            "value": 179.9,
             "changePct": null
           }
         },
         "revenueSeries": [
-          {
-            "date": "2026-10-15",
-            "revenue": 119.9
-          },
           {
             "date": "2026-10-20",
             "revenue": 179.9
@@ -123,23 +119,16 @@
         ],
         "topProducts": [
           {
-            "name": "CAMISETA MODAL TECH - MASC - MARINHO",
-            "revenue": 119.9,
-            "pct": 40,
-            "units": 1,
-            "marginPct": 79.1
-          },
-          {
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
             "revenue": 100,
-            "pct": 33.4,
+            "pct": 55.6,
             "units": 2,
             "marginPct": 60
           },
           {
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
             "revenue": 79.9,
-            "pct": 26.7,
+            "pct": 44.4,
             "units": 1,
             "marginPct": 75
           }
@@ -149,47 +138,41 @@
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
             "units": 2,
             "revenue": 100,
-            "pct": 50
+            "pct": 66.7
           },
           {
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
             "units": 1,
             "revenue": 79.9,
-            "pct": 25
-          },
-          {
-            "name": "CAMISETA MODAL TECH - MASC - MARINHO",
-            "units": 1,
-            "revenue": 119.9,
-            "pct": 25
+            "pct": 33.3
           }
         ],
         "margin": {
-          "overallMarginPct": 71.6,
-          "grossProfit": 214.8,
+          "overallMarginPct": 66.6,
+          "grossProfit": 119.9,
           "costCoveragePct": 100,
           "breakdown": {
-            "grossSales": 359.6,
+            "grossSales": 239.7,
             "discounts": 59.8,
-            "netSales": 299.8,
-            "cost": 85,
-            "profit": 214.8
+            "netSales": 179.9,
+            "cost": 60,
+            "profit": 119.9
           }
         },
         "customers": {
-          "newCustomers": 2,
+          "newCustomers": 1,
           "returningCustomers": 0,
           "recompraPct": 0
         },
         "inventoryStats": {
-          "coverageDays": 42908,
+          "coverageDays": 57210,
           "turnoverRate": 0
         }
       },
       "current_month": {
         "period": {
           "start": "2026-12-01",
-          "end": "2026-12-14"
+          "end": "2026-12-15"
         },
         "kpis": {
           "revenue": {
@@ -278,8 +261,8 @@
     "confirmed": {
       "7d": {
         "period": {
-          "start": "2026-12-07",
-          "end": "2026-12-14"
+          "start": "2026-12-08",
+          "end": "2026-12-15"
         },
         "kpis": {
           "revenue": {
@@ -322,8 +305,8 @@
       },
       "30d": {
         "period": {
-          "start": "2026-11-14",
-          "end": "2026-12-14"
+          "start": "2026-11-15",
+          "end": "2026-12-15"
         },
         "kpis": {
           "revenue": {
@@ -366,28 +349,24 @@
       },
       "90d": {
         "period": {
-          "start": "2026-09-15",
-          "end": "2026-12-14"
+          "start": "2026-09-16",
+          "end": "2026-12-15"
         },
         "kpis": {
           "revenue": {
-            "value": 299.8,
+            "value": 179.9,
             "changePct": null
           },
           "orders": {
-            "value": 2,
+            "value": 1,
             "changePct": null
           },
           "aov": {
-            "value": 149.9,
+            "value": 179.9,
             "changePct": null
           }
         },
         "revenueSeries": [
-          {
-            "date": "2026-10-15",
-            "revenue": 119.9
-          },
           {
             "date": "2026-10-20",
             "revenue": 179.9
@@ -395,23 +374,16 @@
         ],
         "topProducts": [
           {
-            "name": "CAMISETA MODAL TECH - MASC - MARINHO",
-            "revenue": 119.9,
-            "pct": 40,
-            "units": 1,
-            "marginPct": 79.1
-          },
-          {
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
             "revenue": 100,
-            "pct": 33.4,
+            "pct": 55.6,
             "units": 2,
             "marginPct": 60
           },
           {
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
             "revenue": 79.9,
-            "pct": 26.7,
+            "pct": 44.4,
             "units": 1,
             "marginPct": 75
           }
@@ -421,47 +393,41 @@
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
             "units": 2,
             "revenue": 100,
-            "pct": 50
+            "pct": 66.7
           },
           {
             "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
             "units": 1,
             "revenue": 79.9,
-            "pct": 25
-          },
-          {
-            "name": "CAMISETA MODAL TECH - MASC - MARINHO",
-            "units": 1,
-            "revenue": 119.9,
-            "pct": 25
+            "pct": 33.3
           }
         ],
         "margin": {
-          "overallMarginPct": 71.6,
-          "grossProfit": 214.8,
+          "overallMarginPct": 66.6,
+          "grossProfit": 119.9,
           "costCoveragePct": 100,
           "breakdown": {
-            "grossSales": 359.6,
+            "grossSales": 239.7,
             "discounts": 59.8,
-            "netSales": 299.8,
-            "cost": 85,
-            "profit": 214.8
+            "netSales": 179.9,
+            "cost": 60,
+            "profit": 119.9
           }
         },
         "customers": {
-          "newCustomers": 2,
+          "newCustomers": 1,
           "returningCustomers": 0,
           "recompraPct": 0
         },
         "inventoryStats": {
-          "coverageDays": 42908,
+          "coverageDays": 57210,
           "turnoverRate": 0
         }
       },
       "current_month": {
         "period": {
           "start": "2026-12-01",
-          "end": "2026-12-14"
+          "end": "2026-12-15"
         },
         "kpis": {
           "revenue": {
@@ -551,8 +517,8 @@
   "periods": {
     "7d": {
       "period": {
-        "start": "2026-12-07",
-        "end": "2026-12-14"
+        "start": "2026-12-08",
+        "end": "2026-12-15"
       },
       "kpis": {
         "revenue": {
@@ -595,8 +561,8 @@
     },
     "30d": {
       "period": {
-        "start": "2026-11-14",
-        "end": "2026-12-14"
+        "start": "2026-11-15",
+        "end": "2026-12-15"
       },
       "kpis": {
         "revenue": {
@@ -639,28 +605,24 @@
     },
     "90d": {
       "period": {
-        "start": "2026-09-15",
-        "end": "2026-12-14"
+        "start": "2026-09-16",
+        "end": "2026-12-15"
       },
       "kpis": {
         "revenue": {
-          "value": 299.8,
+          "value": 179.9,
           "changePct": null
         },
         "orders": {
-          "value": 2,
+          "value": 1,
           "changePct": null
         },
         "aov": {
-          "value": 149.9,
+          "value": 179.9,
           "changePct": null
         }
       },
       "revenueSeries": [
-        {
-          "date": "2026-10-15",
-          "revenue": 119.9
-        },
         {
           "date": "2026-10-20",
           "revenue": 179.9
@@ -668,23 +630,16 @@
       ],
       "topProducts": [
         {
-          "name": "CAMISETA MODAL TECH - MASC - MARINHO",
-          "revenue": 119.9,
-          "pct": 40,
-          "units": 1,
-          "marginPct": 79.1
-        },
-        {
           "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
           "revenue": 100,
-          "pct": 33.4,
+          "pct": 55.6,
           "units": 2,
           "marginPct": 60
         },
         {
           "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
           "revenue": 79.9,
-          "pct": 26.7,
+          "pct": 44.4,
           "units": 1,
           "marginPct": 75
         }
@@ -694,47 +649,41 @@
           "name": "CAMISETA ALGODÃO PREMIUM - MASC - PRETO",
           "units": 2,
           "revenue": 100,
-          "pct": 50
+          "pct": 66.7
         },
         {
           "name": "CAMISETA ALGODÃO PREMIUM - MASC - DARK BLUE GRAY",
           "units": 1,
           "revenue": 79.9,
-          "pct": 25
-        },
-        {
-          "name": "CAMISETA MODAL TECH - MASC - MARINHO",
-          "units": 1,
-          "revenue": 119.9,
-          "pct": 25
+          "pct": 33.3
         }
       ],
       "margin": {
-        "overallMarginPct": 71.6,
-        "grossProfit": 214.8,
+        "overallMarginPct": 66.6,
+        "grossProfit": 119.9,
         "costCoveragePct": 100,
         "breakdown": {
-          "grossSales": 359.6,
+          "grossSales": 239.7,
           "discounts": 59.8,
-          "netSales": 299.8,
-          "cost": 85,
-          "profit": 214.8
+          "netSales": 179.9,
+          "cost": 60,
+          "profit": 119.9
         }
       },
       "customers": {
-        "newCustomers": 2,
+        "newCustomers": 1,
         "returningCustomers": 0,
         "recompraPct": 0
       },
       "inventoryStats": {
-        "coverageDays": 42908,
+        "coverageDays": 57210,
         "turnoverRate": 0
       }
     },
     "current_month": {
       "period": {
         "start": "2026-12-01",
-        "end": "2026-12-14"
+        "end": "2026-12-15"
       },
       "kpis": {
         "revenue": {
@@ -850,32 +799,12 @@
           "c": 20
         }
       ]
-    },
-    {
-      "d": "2026-10-15T22:00:55-03:00",
-      "t": 119.9,
-      "p": 1,
-      "c": "10034756747521",
-      "r": 0,
-      "li": [
-        {
-          "n": "CAMISETA MODAL TECH - MASC - MARINHO",
-          "v": 119.9,
-          "g": 119.9,
-          "q": 1,
-          "c": 25
-        }
-      ]
     }
   ],
   "customersMap": {
     "10052780884225": {
       "nome": "Camilo T.",
       "email": "mi***************@hotmail.com"
-    },
-    "10034756747521": {
-      "nome": "IVAR V.",
-      "email": "iv******@hotmail.com"
     }
   },
   "metas": {
@@ -883,7 +812,7 @@
   },
   "checkout": {
     "disponivel": true,
-    "desde": "2026-09-15",
+    "desde": "2026-09-16",
     "abandonedFlat": [
       {
         "d": "2026-09-17T04:39:34-03:00",
@@ -1246,9 +1175,9 @@
   },
   "inventory": {
     "totalUnits": 1907,
-    "stalledSkuCount": 303,
-    "stalledUnits": 1859,
-    "stalledValue": 207954.1,
+    "stalledSkuCount": 304,
+    "stalledUnits": 1891,
+    "stalledValue": 211790.9,
     "stockoutSkuCount": 154,
     "lowStockThreshold": 3,
     "lowStockCount": 0,
@@ -1293,6 +1222,16 @@
         "diasSemVender": null,
         "qtd": 26,
         "valorParado": 3897.4
+      },
+      {
+        "produto": "CAMISETA MODAL TECH - MASC - MARINHO",
+        "variacao": "Azul-marinho / M",
+        "sku": "278",
+        "preco": 119.9,
+        "ultimaVenda": null,
+        "diasSemVender": null,
+        "qtd": 32,
+        "valorParado": 3836.8
       },
       {
         "produto": "CAMISETA PIMA - MASC - BRANCO",
@@ -4285,8 +4224,8 @@
         "valorParado": 59.9
       }
     ],
-    "productStalledCount": 87,
-    "productStalledValue": 200481.1,
+    "productStalledCount": 88,
+    "productStalledValue": 209953.2,
     "productStalledList": [
       {
         "produto": "CAMISETA MODAL TECH | PRETO",
@@ -4301,6 +4240,14 @@
         "variacoes": 4,
         "qtd": 70,
         "valorParado": 10493,
+        "ultimaVenda": null,
+        "diasSemVender": null
+      },
+      {
+        "produto": "CAMISETA MODAL TECH - MASC - MARINHO",
+        "variacoes": 4,
+        "qtd": 79,
+        "valorParado": 9472.1,
         "ultimaVenda": null,
         "diasSemVender": null
       },
@@ -9427,89 +9374,7 @@
         }
       }
     ],
-    "ads": [
-      {
-        "id": "120251453995340345",
-        "name": "Tech Modal | Vídeo 02MD | Salvador",
-        "adsetId": "120251453933590345",
-        "campaignId": "120251453933550345",
-        "status": "CAMPAIGN_PAUSED",
-        "creativeName": "Seu dia em Salvador, com mais conforto 2026-10-14-1c5df13c001a61c17ef9bbcf6837819d",
-        "thumb": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/850927307_1532281361998261_4076501326451793094_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8nmEGQD6mPoQ7kNvwGVwYjn&_nc_oc=AdqD2a7zgutvetJzISIyUm6Bi_KMwBAxI3sd4FMKiDDxx5x5RTFjg41aDvu4qunJeN4&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ACTJxZ4EAAAA&_nc_gid=g1AAAasIZKVrWsArJwk5GQ&_nc_tpa=Q5bMBQKRkqy2pYGcqe-MMzEDzwee18zYfp6bCdPea_lbDnOdm6Hrb5w-_stXXcJ-ZYJF7uKDGg4uXbKSJg&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWJONDG1g8aaCgYgDTPIg19zxrp4XTaOvIEouvcrhZ3tA&oe=6B253AFF"
-      },
-      {
-        "id": "120251454345770345",
-        "name": "Mandi - ad003",
-        "adsetId": "120251454345810345",
-        "campaignId": "120251454345820345",
-        "status": "CAMPAIGN_PAUSED",
-        "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-14-66b2e7622a14171b28d63fedb47fd63b",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/838902865_1609599383435207_1642980736391843681_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ZNxaS0ybbeUQ7kNvwGpARrS&_nc_oc=AdoSM-379LbDatp-PRZhbVe0EgHwAD6IcSgLOwq_muLYddZyEugwP4jkbNIoD8qHPhs&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=g1AAAasIZKVrWsArJwk5GQ&_nc_tpa=Q5bMBQJeXZZg5i9tEZJAllL2BYDfpdEApl0BvoC_PCLMpohR9646OGqBfU6f-dLicrQgVYba7_eHIOiY0g&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQU3Xum1FRsUfdsdfnHDiRbsvn_9aaP318DgNRZe2EfC1A&oe=6B251723"
-      },
-      {
-        "id": "120251453933580345",
-        "name": "A camisa que te veste com a modelagem",
-        "adsetId": "120251453933590345",
-        "campaignId": "120251453933550345",
-        "status": "CAMPAIGN_PAUSED",
-        "creativeName": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥 2026-10-13-a6fe26d6306bff777159d0d9036c9c62",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=b7JlsmHUyGgQ7kNvwHIuQRH&_nc_oc=AdoNEtpSAe2UlGy_2S21uvSsOfJzJex4WENB_Cf4oQHmRw4GWcwjkO36cT3CNUYMZ9g&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=g1AAAasIZKVrWsArJwk5GQ&_nc_tpa=Q5bMBQLOmX-Dzzt3zOrOriqZ90gxdv7aYO3gvlI9cxoeERw99FPRkd62XqAunQT-PZBnGu6TigQd0EGxnw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQU46mLrlVRKj1_QIePjmamVwKa4d612xzlhQX4zQ0GPAQ&oe=6B2524A3"
-      },
-      {
-        "id": "120251454345800345",
-        "name": "A camiseta perfeita pra você",
-        "adsetId": "120251454345810345",
-        "campaignId": "120251454345820345",
-        "status": "CAMPAIGN_PAUSED",
-        "creativeName": "Vestir bem em qualquer lugar? 2026-10-13-370c1197c882a8c3ae5776c0c531f2d8",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/829942507_1822698552386735_353231698218940344_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=nNvyFM9P0L0Q7kNvwEJS89z&_nc_oc=Ado1IvZAn_erflu6qEllk_FStcwHWVmIpVmAPNSSq34piT6SbBPyStTpkuMTeKB3eGg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=g1AAAasIZKVrWsArJwk5GQ&_nc_tpa=Q5bMBQJdKh5UWGjU5CHP9ol48fvE4pDt19aNOpXflThm1XULU099qrUt1GET4PvSkVGq0e9xrvaTnSoCMA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVicast66Wnqv3YUnthg6EsOX-lJhl7LCjcT3kZew6_0A&oe=6B2530E7"
-      },
-      {
-        "id": "120251454345780345",
-        "name": "Mandi - ad001",
-        "adsetId": "120251454345810345",
-        "campaignId": "120251454345820345",
-        "status": "CAMPAIGN_PAUSED",
-        "creativeName": "USE 30 DIAS. OU SEU DINHEIRO DE VOLTA. 2026-10-14-9af8ca2480086137a2a80bb738fb70dc",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/839164455_1421294883532515_728141379252146546_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=4k_OYRDR18QQ7kNvwFyUV-c&_nc_oc=AdrkxnfqJ9WYVNEQ7z5QP_e8pszk3e7I7grOQK-hwtA6HVqIwOOZgfrHzdrvO46rJwU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=g1AAAasIZKVrWsArJwk5GQ&_nc_tpa=Q5bMBQJXCCkT5uq52NBfOS6v7nvdhSqtIVChsxRVEL0ZesGdOxfI5Dg764-8xea6hnMwNS0WwMDCdm9FWA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWh2J1tiPcSN2frDuOyStYXVidK9GG4vJoCahEBng2Y5Q&oe=6B2516DC"
-      },
-      {
-        "id": "120251454345790345",
-        "name": "A camisa que te veste com a modelagem",
-        "adsetId": "120251454345810345",
-        "campaignId": "120251454345820345",
-        "status": "CAMPAIGN_PAUSED",
-        "creativeName": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥 2026-10-13-a6fe26d6306bff777159d0d9036c9c62",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/848633269_2205369356693866_8776650070425498533_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=b7JlsmHUyGgQ7kNvwHIuQRH&_nc_oc=AdoNEtpSAe2UlGy_2S21uvSsOfJzJex4WENB_Cf4oQHmRw4GWcwjkO36cT3CNUYMZ9g&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=g1AAAasIZKVrWsArJwk5GQ&_nc_tpa=Q5bMBQLOmX-Dzzt3zOrOriqZ90gxdv7aYO3gvlI9cxoeERw99FPRkd62XqAunQT-PZBnGu6TigQd0EGxnw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQU46mLrlVRKj1_QIePjmamVwKa4d612xzlhQX4zQ0GPAQ&oe=6B2524A3"
-      },
-      {
-        "id": "120251453933540345",
-        "name": "Para todos os lugares",
-        "adsetId": "120251453933590345",
-        "campaignId": "120251453933550345",
-        "status": "CAMPAIGN_PAUSED",
-        "creativeName": "Para todos os lugares, nós temos uma MANDI perfeita para você! ⚡️ 2026-10-13-4fc2619c4f865455599aa09e42bd8bfb",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/848240899_2280608376061376_2511809093155911777_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=qn-IAJ3tz-YQ7kNvwHSVoIu&_nc_oc=AdrXEgxAZk2kom6T7jfaTqmcD2MLLrXwd8Mb21fQ_9rppMnflXeK0d6yInVWkPwxufc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=g1AAAasIZKVrWsArJwk5GQ&_nc_tpa=Q5bMBQK6uPPv4TuusXxAGrytY0SzFvtV1jnZFtuKILCh5LK8ZdyRop_vMloFjbyBDMx_LzPCUI_5EbZvSQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=a7ce7f&_nc_sid=58080a&oh=00_AQU1TKQh3oKv2sCqowU1gn1Ao9zm_VywSIz2AougYp4sFA&oe=6B251148"
-      },
-      {
-        "id": "120251453939740345",
-        "name": "Tech Modal | Vídeo 01MD | Salvador",
-        "adsetId": "120251453933590345",
-        "campaignId": "120251453933550345",
-        "status": "CAMPAIGN_PAUSED",
-        "creativeName": "Leveza para a rotina em Salvador 2026-10-14-376f46d2c8b722870b18eb8df13cbf67",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/847570956_1132859432429581_1854895910338893313_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=XKWF76c_Ze8Q7kNvwEXMK2J&_nc_oc=AdoIzsifn5aSZrkpS2QPDyZZpj2iDSaB7AgxuE8RNJMiDzVEctzTZ22MDlr0bTq0hW8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=g1AAAasIZKVrWsArJwk5GQ&_nc_tpa=Q5bMBQKSC4I_gT5Cs7THtSIiuBLZ_4b4tyUvbBzZoTQDkP4Hfa77U2TF7XeA7Ntof9ToCjVI9XJM552NAQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVWdl3woGZo4hqKB0HpnV0LvyuOaiotlbWdoZoAErootg&oe=6B252545"
-      },
-      {
-        "id": "120251454024230345",
-        "name": "Tech Modal | Catálogo | Salvador",
-        "adsetId": "120251453933590345",
-        "campaignId": "120251453933550345",
-        "status": "CAMPAIGN_PAUSED",
-        "creativeName": "{{product.name}}{{product.price strip_zeros}} 2026-10-14-88c55824a050f3868d52b8652571b2f0",
-        "thumb": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.2147-6/75341531_494485104475166_2751028116179648512_n.png?_nc_cat=1&ccb=1-7&_nc_ohc=qqZKjr7ubAQQ7kNvwGIDBes&_nc_oc=AdoLq9wpah1HKo1joDbDC-j-yuxrQaJuLtDebC0jdjv0kdGdAH925xft6sQKUVq6E-o&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&edm=ACTJxZ4EAAAA&_nc_gid=g1AAAasIZKVrWsArJwk5GQ&_nc_tpa=Q5bMBQI06akdI91zJO7csF8zZmD4qqStxujZR6z-M8g7cE3uzxf3eAD1IaWmmrpUbKfm7gLVMZRJFQcjTA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=39b8c1&_nc_sid=58080a&oh=00_AQWsBNnTWZMvVwckuoQZXdDBEe81yo_Daqw6DGYKMcGgzg&oe=6B253F04"
-      }
-    ],
+    "ads": [],
     "dailyByCampaign": [
       {
         "d": "2026-09-23",
@@ -9982,91 +9847,9 @@
         "k": 3
       }
     ],
-    "dailyByAd": [
-      {
-        "d": "2026-10-15",
-        "id": "120251453933540345",
-        "s": 1.8,
-        "v": 0,
-        "c": 0,
-        "i": 69,
-        "k": 0
-      },
-      {
-        "d": "2026-10-15",
-        "id": "120251453933580345",
-        "s": 1.2,
-        "v": 0,
-        "c": 0,
-        "i": 44,
-        "k": 0
-      },
-      {
-        "d": "2026-10-15",
-        "id": "120251453939740345",
-        "s": 4.7,
-        "v": 0,
-        "c": 0,
-        "i": 169,
-        "k": 4
-      },
-      {
-        "d": "2026-10-15",
-        "id": "120251453995340345",
-        "s": 2.42,
-        "v": 0,
-        "c": 0,
-        "i": 116,
-        "k": 3
-      },
-      {
-        "d": "2026-10-15",
-        "id": "120251454024230345",
-        "s": 0.75,
-        "v": 0,
-        "c": 0,
-        "i": 24,
-        "k": 1
-      },
-      {
-        "d": "2026-10-15",
-        "id": "120251454345770345",
-        "s": 1.72,
-        "v": 0,
-        "c": 0,
-        "i": 59,
-        "k": 2
-      },
-      {
-        "d": "2026-10-15",
-        "id": "120251454345780345",
-        "s": 0.06,
-        "v": 0,
-        "c": 0,
-        "i": 4,
-        "k": 0
-      },
-      {
-        "d": "2026-10-15",
-        "id": "120251454345790345",
-        "s": 0.07,
-        "v": 0,
-        "c": 0,
-        "i": 3,
-        "k": 0
-      },
-      {
-        "d": "2026-10-15",
-        "id": "120251454345800345",
-        "s": 1.95,
-        "v": 0,
-        "c": 0,
-        "i": 28,
-        "k": 1
-      }
-    ],
-    "updatedAt": "2026-12-14T02:19:01.173Z",
-    "historyStart": "2026-08-16",
+    "dailyByAd": [],
+    "updatedAt": "2026-12-15T08:13:09.847Z",
+    "historyStart": "2026-08-17",
     "spend": 0,
     "roas": null,
     "cac": null
@@ -10074,39 +9857,39 @@
   "instagram": {
     "disponivel": true,
     "username": "soumandi.br",
-    "seguidores": 2892,
+    "seguidores": 2893,
     "totalPosts": 322,
     "visualizacoes": {
-      "valor": 2387,
-      "variacaoPct": -8.8
+      "valor": 2330,
+      "variacaoPct": 14.3
     },
     "alcance": {
-      "valor": 589,
-      "variacaoPct": -14.9
+      "valor": 592,
+      "variacaoPct": 31.6
     },
     "interacoes": {
-      "valor": 45,
-      "variacaoPct": 18.4
+      "valor": 44,
+      "variacaoPct": 33.3
     },
     "cliquesLink": {
       "valor": 0,
       "variacaoPct": null
     },
-    "novosSeguidores30d": 32,
+    "novosSeguidores30d": 29,
     "historicoSeguidores": [
       {
-        "d": "2026-12-14",
-        "s": 2892
+        "d": "2026-12-15",
+        "s": 2893
       }
     ],
     "generoPct": {
-      "mulheres": 34.7,
+      "mulheres": 34.8,
       "homens": 51.8
     },
     "faixasEtarias": [
       {
         "valor": "35-44",
-        "qtd": 1104
+        "qtd": 1102
       },
       {
         "valor": "45-54",
@@ -10114,7 +9897,7 @@
       },
       {
         "valor": "25-34",
-        "qtd": 598
+        "qtd": 597
       },
       {
         "valor": "55-64",
@@ -10147,8 +9930,8 @@
       {
         "formato": "Post",
         "posts": 1,
-        "views": 92,
-        "alcance": 45,
+        "views": 113,
+        "alcance": 51,
         "interacoes": 2
       }
     ],
@@ -10158,7 +9941,7 @@
         "tipo": "Reel",
         "legenda": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥",
         "link": "https://www.instagram.com/reel/DblbqdVxWYJ/",
-        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/764844873_18093173435387103_2967572324917232530_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8MYtWehxOqcQ7kNvwHhE9R7&_nc_oc=AdpvOJ1Df00hECIJzK-jpoFBhYSp5yM7lHVVB21nl953LTduT-2ToM1SdGgkZdx5MAw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=tTXB6J1v9qlRvild9alAGg&_nc_tpa=Q5bMBQLeHgRGHsMhnLGUjjWvEvCW6JUVvbVzBaVamdXEBBs82OW4RZH5X280fb8OPAgIYbNqLIVf0KJXaQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQV6zeRCQJgffLdzMAtp9csvHyNWuuVFDaatiscOWcj0MA&oe=6B253825",
+        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/764844873_18093173435387103_2967572324917232530_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=h2TC6mg3WIIQ7kNvwFJBRZj&_nc_oc=Adov5kdlcacDWH-u_gwt-FTi72XelgrNEKzhmBY-fPMnN1z_ZITLPelR8Pn43ILJCkI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=dhLF1Vo1F1b1PghaMbCbOA&_nc_tpa=Q5bMBQK0gUVD83zEAu_iHwwm7JvWGxFh7f65BrbeukH_3kf9-o5IOqTfR-v401N9SdXg_fGGxN6j460Wzw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWaqTyCd229igbRNNdl0ZCFS4MwstRzzjgF8DS4B3dfwA&oe=6B26C1E5",
         "data": "2026-08-03",
         "views": 904,
         "interacoes": 28
@@ -10167,7 +9950,7 @@
         "tipo": "Carrossel",
         "legenda": "A escolha certa para todos os dias. #useMANDI 💥",
         "link": "https://www.instagram.com/p/DcgUFttkWD5/",
-        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/785944620_18095520671387103_8809943797211470363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6C2L3j9PDL0Q7kNvwGKmoDO&_nc_oc=AdoHfHfsOskE-Nv8UHpSxsO7gj2pdotBC2IqU1Rff35qWv-CNnT9E_IlyAoLTf-lfsk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=tTXB6J1v9qlRvild9alAGg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUvBTlX9l-fpdiZtTy3vm0XEzdQk06cXFmb1thZmTIwIg&oe=6B251754",
+        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/785944620_18095520671387103_8809943797211470363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YpB1_L1gvRMQ7kNvwF3yMBU&_nc_oc=Adp9RByeSy22SwvaMgLLGJjYCGtfc6q7zcniJ0Wc4DzgP7lD0ZzjJ-yVMblCJsZN_EU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=dhLF1Vo1F1b1PghaMbCbOA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUPP0sYB9Nd2oH_WInZgi2wdElrqAnW4ybsi1bcuEB38A&oe=6B26D954",
         "data": "2026-08-26",
         "views": 704,
         "interacoes": 7
@@ -10176,16 +9959,16 @@
         "tipo": "Carrossel",
         "legenda": "A nossa linha kids é perfeita para quem ama diversão! 🛝",
         "link": "https://www.instagram.com/p/Dc0_O5vEaXn/",
-        "thumb": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/791706561_18096357410387103_5320828151429830662_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tuY3LJVo8QMQ7kNvwEkgwOL&_nc_oc=AdpFphWZClYmhG-JSJJD8CPUHNYk6SMK8E8k7NLwmM_3b8UUGvt0Baj_Q9CHEHUbcRA&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=tTXB6J1v9qlRvild9alAGg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVmceXh-v2obNIFjAicbhfznlnx3vPvP9Jl6eaG1m_urQ&oe=6B253BA1",
+        "thumb": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/791706561_18096357410387103_5320828151429830662_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tuY3LJVo8QMQ7kNvwEAQgRH&_nc_oc=Adp9X3JkD_PKEwWaDVfdNlmUbeWncdcAYSFCgvLFthYJbDhj4X4BB6gKmHf9w-qipbE&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=dhLF1Vo1F1b1PghaMbCbOA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWR3yEInGZk5Wq-wZkegzc-UwOrrfHiNpdkFgKUnToGpg&oe=6B26C561",
         "data": "2026-09-03",
-        "views": 652,
+        "views": 653,
         "interacoes": 22
       },
       {
         "tipo": "Carrossel",
         "legenda": "Produzida com fibra ecológica e acabamento premium! 🍃",
         "link": "https://www.instagram.com/p/DcD9MEIEQeA/",
-        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/775087424_18094344353387103_1258865531880772696_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kfPYW8f36vUQ7kNvwFGnPh2&_nc_oc=AdrMFNwC5RcMJFalKHoW8hDOvFW-ABrIZXmC3wjFJnOzX7B8JWGd_cZ4VfKMBltlUxQ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=tTXB6J1v9qlRvild9alAGg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWg7du8Q6XxVBH3_p8uth-32JCHcFweKMEidwMvPxJyiQ&oe=6B251C53",
+        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/775087424_18094344353387103_1258865531880772696_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=llRdzKjfTJEQ7kNvwEPaXSQ&_nc_oc=Adpw5VsOzt_AJlG1gU3pCFwoneGHYK7eqjdqQ1v9JUPCJFkTwh9WvIrHyYbpUy-JpPU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=dhLF1Vo1F1b1PghaMbCbOA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWsPcH_F6iyW7l5-lmZorumMKEC5-p9c3YcUtCFc_ARuA&oe=6B26DE53",
         "data": "2026-08-15",
         "views": 602,
         "interacoes": 24
@@ -10194,13 +9977,13 @@
         "tipo": "Reel",
         "legenda": "20% DE DESCONTO NO SITE! 🔥\nJá foi aproveitar?\n\nAcesse clicando no link da bio.",
         "link": "https://www.instagram.com/reel/DbvY3-sxUlz/",
-        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/769130781_18093491603387103_3928212280162811944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=jpiAbxzBse8Q7kNvwEYuaIh&_nc_oc=AdrYI8Ui7nh7Qc_9x0WrVbuioOvT74dJmIHsy3f4f8_vMWXbJQvo8m_2hh8OYBx9VD8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=tTXB6J1v9qlRvild9alAGg&_nc_tpa=Q5bMBQLCPhahJ3HZMFcCTTHyrdROahXhfwQ-Z3_NsDxBQnsl-k3Dx5gxbK7sWjJwup2eK2OjT1g7GJCG9w&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUcRVMSisKvyDmdkKxkQT35NRIoVCW98JQwmpIsMHSi4g&oe=6B251661",
+        "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/769130781_18093491603387103_3928212280162811944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=sRFQR_Cb9S4Q7kNvwEif396&_nc_oc=AdoiI-fka3jf-7iMuMJp16NsSPJbIRccqk9G75amJwCOFWr7hOfZVgMCHYO6LUbFqVU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=dhLF1Vo1F1b1PghaMbCbOA&_nc_tpa=Q5bMBQI-PE-rKhs4YH6kIyizhgLfAUh62aeiMarNy1a-P4RVaFonVHzyu_laAYbht_gJ86rQA7Vby8R0Lw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVnI1LGSsjd3Ms54fCziO7SytduUlpXxNl3LGyW6hTfWg&oe=6B26D861",
         "data": "2026-08-07",
         "views": 598,
         "interacoes": 19
       }
     ],
-    "atualizadoEm": "2026-12-14T02:19:53.963Z"
+    "atualizadoEm": "2026-12-15T08:14:04.941Z"
   },
   "alerts": [
     {
@@ -10213,7 +9996,7 @@
     },
     {
       "type": "warning",
-      "text": "87 produto(s) sem vender nenhuma variação há mais de 180 dias — R$ 200.481,10 parados. Candidatos a promoção."
+      "text": "88 produto(s) sem vender nenhuma variação há mais de 180 dias — R$ 209.953,20 parados. Candidatos a promoção."
     },
     {
       "type": "warning",
@@ -10222,135 +10005,97 @@
   ],
   "insights": {
     "disponivel": true,
-    "geradoEm": "2026-12-14T02:21:23.495Z",
+    "geradoEm": "2026-12-15T08:15:29.727Z",
     "modelo": "claude-sonnet-5",
-    "diagnostico": "A loja está com receita zerada nos últimos 30 dias, uma queda de 100% que foge do padrão de queda de demanda e aponta para falha técnica na jornada de compra, não falta de interesse. Ao mesmo tempo há R$ 200.481,10 parados em 87 produtos sem vender há mais de 180 dias e 154 variações zeradas que vendiam bem, justamente às vésperas do Natal.",
+    "diagnostico": "A loja fechou os últimos 30 dias com receita zerada (queda de 100% em vendas, pedidos e ticket médio), um quadro atípico que exige destravar o funil antes de qualquer campanha, enquanto R$209.953,20 seguem parados em 88 produtos parados há mais de 180 dias.",
     "acoes": [
       {
-        "titulo": "Testar o checkout completo hoje, antes de investir em mais nada",
+        "titulo": "Diagnosticar e destravar o funil de compra hoje",
         "prioridade": "alta",
         "categoria": "checkout",
-        "porque": "Receita e pedidos caíram 100% em 30 dias simultaneamente, o que é incompatível com apenas queda de demanda.",
-        "como": "Faça agora uma compra teste de ponta a ponta no site: adicionar ao carrinho, preencher frete, pagar com Pix, cartão e boleto, em desktop e celular. Se qualquer etapa travar, erro de cálculo de frete, gateway de pagamento fora do ar ou certificado expirado, corrija com o time técnico ainda hoje antes de subir qualquer campanha. Só depois de confirmar uma venda teste aprovada, libere o restante do plano."
+        "porque": "Receita, pedidos e ticket médio caíram 100% nos últimos 7 e 30 dias — isso não é queda de demanda, é sinal de funil quebrado.",
+        "como": "Faça agora uma compra teste ponta a ponta no site (carrinho, frete, gateway de pagamento e confirmação por e-mail) e confira se o pixel/checkout está processando pedidos normalmente. Revise se o meio de pagamento (cartão, Pix, boleto) está ativo no gateway e se não há erro de certificado ou integração quebrada. Sem isso resolvido, nenhuma campanha de Natal vai converter."
       },
       {
-        "titulo": "Campanha de Natal liquidando o estoque parado de R$200 mil",
+        "titulo": "Lançar campanha de Natal com a linha masculina parada",
         "prioridade": "alta",
         "categoria": "vendas",
-        "porque": "87 produtos somam R$ 200.481,10 parados há mais de 180 dias, capital morto que o Natal pode destravar.",
-        "como": "Monte a campanha 'Presente Certo de Natal' com 30% de off nas linhas CAMISETA MODAL TECH (Preto, Branco, Creme, Verde Militar, Azul Celeste, Marrom, Sunset) e CAMISETA PIMA (Preto, Branco, Selva), que concentram o maior volume parado, assumindo margem média de 55% o desconto ainda preserva rentabilidade. Frete grátis acima de R$ 180, valor acima do ticket médio histórico de R$ 299,80 para não canibalizar margem. Divulgue via Reels e Carrossel no Instagram (formatos que já performaram acima de 600 views) e dispare para a base de clientes por e-mail/WhatsApp até dia 20/12 para garantir entrega antes do Natal. Texto pronto: 'Presente certo não é sorte, é escolha certa. 30% OFF em peças selecionadas + frete grátis acima de R$180. Só até 20/12 para chegar a tempo do Natal! 🎄 #useMANDI'."
+        "porque": "88 produtos 100% parados somam R$209.953,20 em estoque, e o Natal (25/12) é a janela comercial mais forte dos próximos 16 dias para escoar isso.",
+        "como": "Monte a campanha 'Natal MANDI' com 30% off nas linhas CAMISETA MODAL TECH (Preto, Marinho, Branco, Creme, Verde Militar) e CAMISETA PIMA MASC (Preto, Branco, Selva), que concentram R$79.288 do estoque parado, assumindo margem bruta média de 55% — o desconto ainda preserva margem positiva. Frete grátis acima de R$220 (acima do ticket médio histórico de R$179,90) para subir o ticket. Divulgue no Instagram (stories + feed, aproveitando o formato Reel que já performa, como nos exemplos com 904 e 598 views) e dispare para a base de clientes recorrentes via e-mail/WhatsApp até dia 22/12 para garantir entrega no prazo. Texto pronto: '🎄 Natal MANDI chegando: até 30% OFF nas peças mais pedidas + frete grátis acima de R$220! Garanta até dia 22/12 para chegar a tempo do Natal. Corre pro link da bio 🔥'"
       },
       {
-        "titulo": "Repor as 10 variações zeradas que vendiam antes do Natal",
+        "titulo": "Liquidar os 88 produtos parados com desconto agressivo",
         "prioridade": "alta",
         "categoria": "estoque",
-        "porque": "154 variações estão com estoque zerado enquanto o produto segue anunciado, perdendo venda garantida, como P/G/GG/XG da Camiseta Algodão Premium Verde Floresta e tamanhos infantis Branco/Cinza/Off White.",
-        "como": "Acione hoje o fornecedor para reposição expressa das 10 variações prioritárias: Camiseta Algodão Premium Masc Verde Floresta (P, G, GG, XG) e Camiseta Algodão Premium Infantil nos tamanhos 4/Branco, 8/Cinza, 12/Cinza, 2/4/8 Off White. Prazo máximo de entrega: 19/12, para voltar ao site antes do pico de compras de Natal entre 20 e 23/12. Se o fornecedor não cumprir o prazo, remova o alerta de 'disponível' dessas variações no site para não gerar checkout abandonado por falta de grade."
+        "porque": "São R$209.953,20 parados sem nenhuma venda há mais de 180 dias — capital girando a zero não bate meta de mês nenhum.",
+        "como": "Crie uma aba 'Outlet Fim de Estoque' no site com 40% off fixo para as 10 peças mais paradas (CAMISETA MODAL TECH PRETO, PIMA MASC PRETO, MODAL TECH MARINHO, PIMA MASC BRANCO, MODAL TECH BRANCO, MODAL TECH CREME, MODAL TECH VERDE MILITAR, MODAL TECH AZUL CELESTE, MODAL TECH MARROM, PIMA MASC SELVA), assumindo margem de 55% — ainda sobra margem positiva mesmo com 40% off. Anuncie como 'liquidação separada do Natal' nos Stories, deixando claro que é estoque final sem reposição, para gerar urgência de compra."
       },
       {
-        "titulo": "Kit 2 peças por preço fixo para subir o ticket médio",
+        "titulo": "Repor em 10 dias as variações zeradas que vendiam",
+        "prioridade": "media",
+        "categoria": "estoque",
+        "porque": "154 variações estão com estoque zerado enquanto o produto segue ativo no site, perdendo venda de quem já demonstrou interesse nesses modelos.",
+        "como": "Priorize a reposição das 10 variações da linha CAMISETA ALGODÃO PREMIUM (tamanhos P a XG em Verde Floresta, e tamanhos infantis em Branco, Cinza e Off White), com prazo de reposição de 10 dias úteis junto ao fornecedor. Assim que a grade voltar, reative o SKU no site e avise via story 'voltou ao estoque' para quem favoritou ou pesquisou o produto."
+      },
+      {
+        "titulo": "Criar kit 2 camisetas para subir o ticket médio",
         "prioridade": "media",
         "categoria": "margem",
-        "porque": "O ticket médio do mês anterior foi R$ 299,80; sem aumentar investimento em divulgação, subir o valor médio do pedido é a alavanca mais barata de faturamento.",
-        "como": "Crie o Kit Natal: 2 Camisetas Pima (preço unitário R$ 149,90) por R$ 259,90, ticket 20% acima da média atual, usando o estoque parado de Pima Preto e Branco como prioridade de composição. Destaque o kit na home e no link da bio do Instagram como opção de presente duplo. Assumindo que 40 pedidos no período migrem do ticket médio de R$ 299,80 para R$ 259,90 em dobro de peças, o ganho de margem vem do volume de peças escoadas, não do preço — a meta é zerar 76 peças de Pima pelo kit até 23/12."
-      },
-      {
-        "titulo": "Reativar clientes recorrentes com oferta exclusiva de Natal",
-        "prioridade": "media",
-        "categoria": "clientes",
-        "porque": "Cliente que já comprou custa zero de aquisição e a base não está sendo acionada enquanto a loja está sem vendas há 30 dias.",
-        "como": "Dispare hoje um WhatsApp/e-mail segmentado para clientes que já compraram, oferecendo 25% off exclusivo com cupom NATALVIP25, válido até 22/12, antes da campanha pública de 30%. Isso testa a saúde do checkout com pedidos reais de clientes de confiança e gera caixa rápido sem custo de mídia. Acompanhe a taxa de abertura e conversão desse disparo como termômetro de saúde da loja."
+        "porque": "O ticket médio histórico é de R$179,90; empurrar para R$230 nos mesmos pedidos, assumindo retomada de 100 pedidos/mês, gera +R$5.010 de faturamento sem gastar mais em aquisição.",
+        "como": "Monte o kit 'Leve 2 por R$139,90' cruzando a linha CAMISETA MODAL TECH com a CAMISETA PIMA MASC (ambas com estoque parado), vendido como combo único na vitrine e no checkout como upsell. Combine com o frete grátis acima de R$220 da campanha de Natal para reforçar o incentivo de levar mais peças por pedido."
       }
     ],
     "cronograma": [
       {
-        "data": "2026-12-14",
-        "titulo": "Testar checkout completo em todos os meios de pagamento",
-        "detalhe": "Fazer compra teste real com Pix, cartão e boleto, desktop e mobile. Corrigir qualquer falha com o time técnico ainda hoje."
-      },
-      {
         "data": "2026-12-15",
-        "titulo": "Acionar fornecedor para repor as 10 variações zeradas",
-        "detalhe": "Confirmar prazo de entrega até 19/12 para Verde Floresta (P/G/GG/XG) e infantis Branco/Cinza/Off White."
+        "titulo": "Testar o funil de compra ponta a ponta",
+        "detalhe": "Fazer pedido teste no site, validar pagamento e confirmação de e-mail antes de subir qualquer campanha."
       },
       {
         "data": "2026-12-16",
-        "titulo": "Subir banners e página da campanha de Natal no site",
-        "detalhe": "Publicar a campanha 30% off nas linhas Modal Tech e Pima com frete grátis acima de R$180."
+        "titulo": "Subir banners e página da campanha de Natal",
+        "detalhe": "Ativar a aba com 30% off nas linhas MODAL TECH e PIMA MASC e configurar o frete grátis acima de R$220."
+      },
+      {
+        "data": "2026-12-16",
+        "titulo": "Criar aba Outlet com 40% off nos parados",
+        "detalhe": "Publicar as 10 peças mais paradas com desconto fixo e aviso de estoque final."
       },
       {
         "data": "2026-12-17",
-        "titulo": "Disparar WhatsApp/e-mail VIP para base de clientes",
-        "detalhe": "Enviar cupom NATALVIP25 para clientes recorrentes, 3 dias antes da campanha pública."
+        "titulo": "Disparar e-mail/WhatsApp para a base",
+        "detalhe": "Enviar a campanha de Natal e o combo de kits para clientes recorrentes."
       },
       {
         "data": "2026-12-18",
-        "titulo": "Publicar Reels da campanha de Natal no Instagram",
-        "detalhe": "Usar formato Reel, que já rendeu 904 e 598 views, mostrando as peças com desconto."
+        "titulo": "Postar Reel da campanha de Natal",
+        "detalhe": "Reels performam melhor no perfil (ex: 904 views); gravar peça usando as camisetas em liquidação."
       },
       {
         "data": "2026-12-19",
-        "titulo": "Checar chegada da reposição de estoque",
-        "detalhe": "Confirmar se as variações zeradas voltaram ao site antes do pico de vendas de Natal."
+        "titulo": "Conferir se vendas voltaram a entrar",
+        "detalhe": "Revisar painel de pedidos; se seguir zerado, escalar o problema técnico como prioridade máxima."
       },
       {
         "data": "2026-12-20",
-        "titulo": "Lançar campanha pública de 30% off para todos",
-        "detalhe": "Abrir o cupom geral da campanha de Natal para toda a base e seguidores, com prazo até 23/12 para entrega."
+        "titulo": "Postar story do Outlet Fim de Estoque",
+        "detalhe": "Reforçar urgência: 'últimas peças, sem reposição' nas 10 peças mais paradas."
       },
       {
         "data": "2026-12-22",
-        "titulo": "Revisar giro do estoque parado e ajustar kits",
-        "detalhe": "Ver quais peças da lista de R$200 mil parados ainda não giraram e reforçar divulgação delas nos stories."
+        "titulo": "Último chamado para entrega no Natal",
+        "detalhe": "Postar e enviar e-mail avisando prazo final de compra para chegar até 25/12."
       },
       {
-        "data": "2026-12-23",
-        "titulo": "Último aviso de frete grátis e prazo de entrega",
-        "detalhe": "Comunicar prazo final para compra chegar até o Natal, reforçando urgência."
+        "data": "2026-12-26",
+        "titulo": "Avaliar resultado da campanha de Natal",
+        "detalhe": "Comparar receita e ticket médio do período com a meta; decidir se estende o desconto até Ano Novo."
       },
       {
-        "data": "2026-12-28",
-        "titulo": "Revisão pós-Natal da campanha e checkout",
-        "detalhe": "Conferir taxa de abandono de checkout, vendas totais da campanha e decidir se estende o desconto para o Ano Novo."
+        "data": "2026-12-29",
+        "titulo": "Conferir chegada da reposição das variações zeradas",
+        "detalhe": "Cobrar fornecedor sobre as 10 variações da linha ALGODÃO PREMIUM e reativar SKUs assim que chegarem."
       }
-    ],
-    "pautaStories": [
-      {
-        "dia": "2026-12-16",
-        "diaSemana": "quarta",
-        "tema": "Reel das Camisetas Modal Tech com modelagem perfeita, já na campanha de Natal"
-      },
-      {
-        "dia": "2026-12-17",
-        "diaSemana": "quinta",
-        "tema": "Bastidor da separação dos pedidos VIP da base de clientes"
-      },
-      {
-        "dia": "2026-12-18",
-        "diaSemana": "sexta",
-        "tema": "Prova social: cliente usando a Camiseta Pima Preto ou Branco"
-      },
-      {
-        "dia": "2026-12-19",
-        "diaSemana": "sábado",
-        "tema": "Oferta: anúncio do Kit Natal 2 Camisetas Pima por R$259,90"
-      },
-      {
-        "dia": "2026-12-20",
-        "diaSemana": "domingo",
-        "tema": "Enquete: qual cor da Modal Tech você escolhe para presentear"
-      },
-      {
-        "dia": "2026-12-21",
-        "diaSemana": "segunda",
-        "tema": "Carrossel da linha kids, formato que já rendeu 652 views"
-      },
-      {
-        "dia": "2026-12-22",
-        "diaSemana": "terça",
-        "tema": "Contagem regressiva: último dia de frete grátis antes do Natal"
-      }
-    ],
-    "pautaGeradaEm": "2026-12-14T02:21:23.495Z"
+    ]
   }
 }
