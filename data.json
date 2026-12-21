@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T15:55:43.848Z",
+  "updatedAt": "2026-12-21T20:01:19.768Z",
   "defaultPeriod": "30d",
   "defaultRevenueMode": "confirmed",
   "periodsByMode": {
     "total": {
       "7d": {
         "period": {
-          "start": "2026-12-13",
-          "end": "2026-12-20"
+          "start": "2026-12-14",
+          "end": "2026-12-21"
         },
         "kpis": {
           "revenue": {
@@ -50,8 +50,8 @@
       },
       "30d": {
         "period": {
-          "start": "2026-11-20",
-          "end": "2026-12-20"
+          "start": "2026-11-21",
+          "end": "2026-12-21"
         },
         "kpis": {
           "revenue": {
@@ -94,8 +94,8 @@
       },
       "90d": {
         "period": {
-          "start": "2026-09-21",
-          "end": "2026-12-20"
+          "start": "2026-09-22",
+          "end": "2026-12-21"
         },
         "kpis": {
           "revenue": {
@@ -139,7 +139,7 @@
       "current_month": {
         "period": {
           "start": "2026-12-01",
-          "end": "2026-12-20"
+          "end": "2026-12-21"
         },
         "kpis": {
           "revenue": {
@@ -228,8 +228,8 @@
     "confirmed": {
       "7d": {
         "period": {
-          "start": "2026-12-13",
-          "end": "2026-12-20"
+          "start": "2026-12-14",
+          "end": "2026-12-21"
         },
         "kpis": {
           "revenue": {
@@ -272,8 +272,8 @@
       },
       "30d": {
         "period": {
-          "start": "2026-11-20",
-          "end": "2026-12-20"
+          "start": "2026-11-21",
+          "end": "2026-12-21"
         },
         "kpis": {
           "revenue": {
@@ -316,8 +316,8 @@
       },
       "90d": {
         "period": {
-          "start": "2026-09-21",
-          "end": "2026-12-20"
+          "start": "2026-09-22",
+          "end": "2026-12-21"
         },
         "kpis": {
           "revenue": {
@@ -361,7 +361,7 @@
       "current_month": {
         "period": {
           "start": "2026-12-01",
-          "end": "2026-12-20"
+          "end": "2026-12-21"
         },
         "kpis": {
           "revenue": {
@@ -451,8 +451,8 @@
   "periods": {
     "7d": {
       "period": {
-        "start": "2026-12-13",
-        "end": "2026-12-20"
+        "start": "2026-12-14",
+        "end": "2026-12-21"
       },
       "kpis": {
         "revenue": {
@@ -495,8 +495,8 @@
     },
     "30d": {
       "period": {
-        "start": "2026-11-20",
-        "end": "2026-12-20"
+        "start": "2026-11-21",
+        "end": "2026-12-21"
       },
       "kpis": {
         "revenue": {
@@ -539,8 +539,8 @@
     },
     "90d": {
       "period": {
-        "start": "2026-09-21",
-        "end": "2026-12-20"
+        "start": "2026-09-22",
+        "end": "2026-12-21"
       },
       "kpis": {
         "revenue": {
@@ -584,7 +584,7 @@
     "current_month": {
       "period": {
         "start": "2026-12-01",
-        "end": "2026-12-20"
+        "end": "2026-12-21"
       },
       "kpis": {
         "revenue": {
@@ -677,18 +677,8 @@
   },
   "checkout": {
     "disponivel": true,
-    "desde": "2026-09-21",
+    "desde": "2026-09-22",
     "abandonedFlat": [
-      {
-        "d": "2026-09-22T09:00:05-03:00",
-        "t": 489.9,
-        "li": [
-          {
-            "n": "CAMISETA PIMA - MASC - PRETO",
-            "q": 5
-          }
-        ]
-      },
       {
         "d": "2026-09-22T17:14:33-03:00",
         "t": 79.9,
@@ -9723,8 +9713,8 @@
       }
     ],
     "dailyByAd": [],
-    "updatedAt": "2026-12-20T15:55:46.428Z",
-    "historyStart": "2026-08-22",
+    "updatedAt": "2026-12-21T20:01:22.426Z",
+    "historyStart": "2026-08-23",
     "spend": 0,
     "roas": null,
     "cac": null
@@ -9732,19 +9722,19 @@
   "instagram": {
     "disponivel": true,
     "username": "soumandi.br",
-    "seguidores": 2895,
+    "seguidores": 2894,
     "totalPosts": 322,
     "visualizacoes": {
-      "valor": 2277,
-      "variacaoPct": 44
-    },
-    "alcance": {
-      "valor": 568,
+      "valor": 2263,
       "variacaoPct": 46
     },
+    "alcance": {
+      "valor": 571,
+      "variacaoPct": 52.3
+    },
     "interacoes": {
-      "valor": 43,
-      "variacaoPct": 126.3
+      "valor": 15,
+      "variacaoPct": -67.4
     },
     "cliquesLink": {
       "valor": 0,
@@ -9753,8 +9743,8 @@
     "novosSeguidores30d": 32,
     "historicoSeguidores": [
       {
-        "d": "2026-12-20",
-        "s": 2895
+        "d": "2026-12-21",
+        "s": 2894
       }
     ],
     "generoPct": {
@@ -9764,7 +9754,7 @@
     "faixasEtarias": [
       {
         "valor": "35-44",
-        "qtd": 1104
+        "qtd": 1103
       },
       {
         "valor": "45-54",
@@ -9772,7 +9762,7 @@
       },
       {
         "valor": "25-34",
-        "qtd": 596
+        "qtd": 597
       },
       {
         "valor": "55-64",
@@ -9782,11 +9772,11 @@
     "cidades": [
       {
         "cidade": "Salvador, Bahia",
-        "pct": 62.9
+        "pct": 63
       },
       {
         "cidade": "Lauro de Freitas, Bahia",
-        "pct": 4.2
+        "pct": 4.1
       },
       {
         "cidade": "São Paulo, São Paulo (state)",
@@ -9816,7 +9806,7 @@
         "tipo": "Reel",
         "legenda": "A camisa que te veste com a modelagem perfeita em todos os lugares! #useMANDI 🔥",
         "link": "https://www.instagram.com/reel/DblbqdVxWYJ/",
-        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/764844873_18093173435387103_2967572324917232530_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=dfsIyVZpzHYQ7kNvwGbUAVn&_nc_oc=Adpg4ExvGDtJCqbn_cFZl7H944Xl7EYBMgsYu2wdOVAmz0cBY95HMguxOlmsiwMEnuA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=o-DqVL2-5Y3n9DAIvzFD_A&_nc_tpa=Q5bMBQI5AzVfoi-rJ-gr5zc0G_pVLJCRZWesEUo71eeVHUciH9KD-nCkxEVXOvDuOm52OXS2J01expcELw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVflEuO9_juvJxcSdEq6Rnze-qShVelkHQG5D6clbtSHw&oe=6B2DC9E5",
+        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/764844873_18093173435387103_2967572324917232530_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=y1NqAuT9P-MQ7kNvwEzx-3S&_nc_oc=Adokn9u7xXOVDPyeYbDYZJIF6Mgp_zRJbnaKiNrGRQvFZOtAWUYzjUn_5JCkEOf7Z-0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hNRRaATrmOXjwgexUPFtZg&_nc_tpa=Q5bMBQJ_uF9zntyvDk3IqrQQlR6IhoDKx_FV2qltt6gEqwnqAxroaMNY3PSGoxOescUujsAbs6bPujmurg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWAAZ0wACovV8cIJkezjUIuzYVgB6_yYB_Uin7FB-Y0fA&oe=6B2F53A5",
         "data": "2026-08-03",
         "views": 904,
         "interacoes": 28
@@ -9825,7 +9815,7 @@
         "tipo": "Carrossel",
         "legenda": "A escolha certa para todos os dias. #useMANDI 💥",
         "link": "https://www.instagram.com/p/DcgUFttkWD5/",
-        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/785944620_18095520671387103_8809943797211470363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ehHYNve3ELoQ7kNvwEGssE-&_nc_oc=Adrfsqp1FL6agIk2KIDufBVRzqHmQsE5y2ODm8mnORBhnkX61ryC32RcVZ5KOE4KCUQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=o-DqVL2-5Y3n9DAIvzFD_A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWRlUbs_BrihkMW30oyP-63wDObGND7uDUw6izub_1RlA&oe=6B2DE154",
+        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/785944620_18095520671387103_8809943797211470363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qtY8N579MCwQ7kNvwEbzUvD&_nc_oc=AdqhmeNQET4Z7ZregX5Sw0Fg_UCkU1zFz1YrxXGhMGD61YiDyPRJGv15eWJx_I77tn8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hNRRaATrmOXjwgexUPFtZg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW9Ky1wsyrQRZsgUDI1wg6VbhegtPj_h7Aohb-O0QV3Aw&oe=6B2F6B14",
         "data": "2026-08-26",
         "views": 704,
         "interacoes": 7
@@ -9834,7 +9824,7 @@
         "tipo": "Carrossel",
         "legenda": "A nossa linha kids é perfeita para quem ama diversão! 🛝",
         "link": "https://www.instagram.com/p/Dc0_O5vEaXn/",
-        "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/791706561_18096357410387103_5320828151429830662_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1zlvdJZH2TgQ7kNvwGRzKu8&_nc_oc=AdqIhU0_ij62kxqELQ_rTZxbX6XbnixzIL9IJVjRTm51DJGxeF88ynmwH7vJEfj_cmE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=o-DqVL2-5Y3n9DAIvzFD_A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW0wmQEr4LL6qJtmLwxbwucNjcAvGlR20PlbmFmrbuJPA&oe=6B2DCD61",
+        "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/791706561_18096357410387103_5320828151429830662_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1zlvdJZH2TgQ7kNvwEyYVPH&_nc_oc=AdoPrqdJnjOB21Emc3DicwH42NSKyddREqpQGTNEoXZknrLXFK544z0qJkYPAgequ0M&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hNRRaATrmOXjwgexUPFtZg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWlVwbm3XsYawEOCtgtDJGD6y05wd-hYx733pRj633Ceg&oe=6B2F5721",
         "data": "2026-09-03",
         "views": 653,
         "interacoes": 22
@@ -9843,7 +9833,7 @@
         "tipo": "Carrossel",
         "legenda": "Produzida com fibra ecológica e acabamento premium! 🍃",
         "link": "https://www.instagram.com/p/DcD9MEIEQeA/",
-        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/775087424_18094344353387103_1258865531880772696_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rz50zey2mmcQ7kNvwERFAf7&_nc_oc=AdpO3Vu2N9wX0xi5yUd50HCjtD4NWRdGBh2x4Gk1OoLzMLq0aVyslOjUo2ov8AwxKC0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=o-DqVL2-5Y3n9DAIvzFD_A&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWrpvO5nnf9dHgvQAhBPSQLaoHVUbBgO4rNS5lxzPbGGw&oe=6B2DE653",
+        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/775087424_18094344353387103_1258865531880772696_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rz50zey2mmcQ7kNvwEWUJLd&_nc_oc=Adorfamr8-4406bbYOMg-6u06j52eKHCUr5m4F7nS2RpHK0c-7kk8IKbySvofMN6dvk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hNRRaATrmOXjwgexUPFtZg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQU6IbNw2KaBtFxROZQPmrSIuGWiNvuuRWN7O49Uu6J-_g&oe=6B2F7013",
         "data": "2026-08-15",
         "views": 602,
         "interacoes": 24
@@ -9852,13 +9842,13 @@
         "tipo": "Reel",
         "legenda": "20% DE DESCONTO NO SITE! 🔥\nJá foi aproveitar?\n\nAcesse clicando no link da bio.",
         "link": "https://www.instagram.com/reel/DbvY3-sxUlz/",
-        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/769130781_18093491603387103_3928212280162811944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QGWEjcWJ02QQ7kNvwG2L-ux&_nc_oc=Adosq1SZu7Ht6V0d-Q4Cah5nWu_lP_gG8WCgAQaDJgru8J-I-iy5qIPhuzn62-_Vc7Y&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=o-DqVL2-5Y3n9DAIvzFD_A&_nc_tpa=Q5bMBQIwuYaZfrqbtbkA8FOvHNY2ACw68FWFk8Uv7uGkBhJnY8IyzEv3trnWGnrU63g0sNFDnbeMgcRu8g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQX_vf0CPwfMZAZuJRDYmLN7RrUak8swo00gxMge-q1dug&oe=6B2DE061",
+        "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/769130781_18093491603387103_3928212280162811944_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=wLAHaSvOFH0Q7kNvwERNcXm&_nc_oc=Ado-2fePlTKri_nqr5kTwYV_ZOWax5P_43Gb-7zIl9Nz2fPy4e05iNw_jXQkLwpSbP8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hNRRaATrmOXjwgexUPFtZg&_nc_tpa=Q5bMBQLiQjvuVOHWsmZDzMvYtNZa4JXaW4vz2VzPL-1oix3B-RNWZVCjFDeM2hXyQheH70prRoGtL0dyDQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVCJXORcFwmZk2L4hw57FoHppe__Na8UDjqHDG5YbqypQ&oe=6B2F6A21",
         "data": "2026-08-07",
         "views": 598,
         "interacoes": 19
       }
     ],
-    "atualizadoEm": "2026-12-20T15:56:33.155Z"
+    "atualizadoEm": "2026-12-21T20:02:14.301Z"
   },
   "alerts": [
     {
@@ -9872,87 +9862,125 @@
   ],
   "insights": {
     "disponivel": true,
-    "geradoEm": "2026-12-20T15:57:50.381Z",
+    "geradoEm": "2026-12-21T20:03:47.486Z",
     "modelo": "claude-sonnet-5",
-    "diagnostico": "A loja está com vendas zeradas nos últimos 7 e 30 dias e R$ 213.069,30 travados em 90 produtos sem girar há mais de 180 dias — a prioridade absoluta agora é gerar caixa com o Natal e destravar estoque parado, não escalar investimento.",
+    "diagnostico": "A loja fechou os últimos 30 dias com zero vendas confirmadas enquanto carrega R$213.069,30 em 90 produtos parados e 154 variações zeradas que vendiam bem, sinal de ruptura grave entre estoque e demanda. No Instagram o alcance orgânico cresce (+52,3%) mas os cliques no link ficaram em zero, ou seja, a atenção existe e não está sendo convertida em visita ao site.",
     "acoes": [
       {
-        "titulo": "Campanha de Natal com liquidação das peças paradas",
+        "titulo": "Lançar campanha de Natal com estoque parado",
         "prioridade": "alta",
         "categoria": "vendas",
-        "porque": "Faltam 5 dias para o Natal e a loja está sem nenhuma venda registrada nos últimos 7 dias, com R$ 213.069,30 parados em estoque.",
-        "como": "Suba no site e no Instagram a campanha 'Natal MANDI': 30% off nas linhas CAMISETA MODAL TECH (preto, marinho, branco, creme, verde militar, azul celeste, marrom) e CAMISETA PIMA (preto, branco, selva), que somam R$ 85.287,70 parados, com frete grátis acima de R$ 180. Dispare para a base via WhatsApp/e-mail e publique 2 Reels e 1 Carrossel até dia 24/12, formato igual ao do Reel que já bateu 904 views. Texto pronto: 'Natal chegando e seu guarda-roupa pede reforço 🎄 30% OFF em camisetas selecionadas + frete grátis acima de R$180. Só até 24/12. Corre no link da bio! #useMANDI'."
+        "porque": "R$213.069,30 estão parados em 90 produtos há mais de 180 dias e o Natal (25/12) é a última data comercial do ano para girar esse estoque.",
+        "como": "Monte a coleção 'Natal MANDI' com as 10 linhas mais paradas (Camiseta Modal Tech Preto, Pima Masc Preto, Modal Tech Marinho e Branco à frente) com 20% off + frete grátis acima de R$180. Divulgue no Instagram (feed, stories e Reels) e dispare para toda a base por e-mail/WhatsApp ainda hoje. Texto pronto: \"🎄 Natal MANDI chegou! 20% OFF em peças selecionadas + Frete GRÁTIS acima de R$180. Só até sexta, 25/12. Corre no link da bio! #useMANDI\"."
       },
       {
-        "titulo": "Liquidar as 90 peças 100% paradas com desconto de 40%",
+        "titulo": "Abrir liquidação permanente do estoque parado",
         "prioridade": "alta",
         "categoria": "estoque",
-        "porque": "São R$ 213.069,30 em 90 produtos sem vender nenhuma variação há mais de 180 dias, capital morto parado no estoque.",
-        "como": "Aplique 40% de desconto nessas 90 peças (compatível com margem assumida de 55%, ainda deixa margem positiva) e crie uma aba 'Liquidação de Inverno' no site, com banner fixo no topo e destaque no Instagram. Priorize giro das 3 maiores: CAMISETA MODAL TECH PRETO (R$ 16.306,40), CAMISETA PIMA MASC PRETO (R$ 10.493) e CAMISETA MODAL TECH MARINHO (R$ 9.472,10). Mantenha a oferta por 10 dias e reavalie o giro em 02/01."
+        "porque": "A Camiseta Modal Tech Preto sozinha tem 136 peças e R$16.306,40 parados, o maior valor travado do estoque.",
+        "como": "Assumindo margem bruta média de 55%, aplique 30% de desconto fixo nessas 90 peças (ainda deixa cerca de 25 pontos de margem) em uma aba 'Liquida Dezembro' no site, com banner na home a partir de amanhã. Rode essa vitrine até 31/12 e corte o desconto para 15% em janeiro apenas no que ainda sobrar."
       },
       {
-        "titulo": "Frete grátis acima de R$ 180 para subir o ticket médio",
+        "titulo": "Repor as 10 variações zeradas que vendiam",
+        "prioridade": "media",
+        "categoria": "estoque",
+        "porque": "10 variações da Camiseta Algodão Premium (Verde Floresta em P/G/GG/XG e Off White/Cinza infantil) estão com estoque zero mas tinham histórico de venda.",
+        "como": "Abra hoje o pedido de reposição com o fornecedor com prazo de 7 dias úteis para essas grades. Enquanto isso, marque os anúncios dessas variações como 'esgotado — chega dia 29/12' no site para não perder a demanda que já existe."
+      },
+      {
+        "titulo": "Subir ticket médio com kit e frete grátis",
         "prioridade": "alta",
         "categoria": "margem",
-        "porque": "Assumindo ticket médio histórico de R$ 120 (dado zerado no período), cada pedido que sobe para R$ 180 gera +50% de faturamento sem gastar mais em aquisição.",
-        "como": "Configure frete grátis automático acima de R$ 180 no checkout, valor acima do ticket médio assumido, incentivando o cliente a levar a segunda peça. Combine com um banner 'Leve 2, o frete é por nossa conta' e destaque isso nos stories do Instagram durante a campanha de Natal. Isso ataca ticket médio sem precisar de desconto adicional nem mais investimento em divulgação."
+        "porque": "Com R$0 investido em anúncio nos últimos 30 dias, a única alavanca de faturamento sem gasto extra é aumentar o valor de cada pedido.",
+        "como": "Assumindo ticket médio histórico de catálogo em torno de R$120 (peças de R$59,90 a R$79,90), lance a oferta 'Leve 2 e ganhe frete grátis' com gatilho de frete grátis a partir de R$180 — acima do ticket atual. Isso empurra o pedido médio de R$120 para a faixa de R$180-200, um ganho estimado de 50-65% de faturamento por pedido sem aumentar investimento. Ative essa régua junto com a campanha de Natal e mantenha até 05/01."
       },
       {
-        "titulo": "Repor em 10 dias as 154 variações zeradas que vendiam",
-        "prioridade": "media",
-        "categoria": "estoque",
-        "porque": "154 variações de tamanho/cor estão com estoque zerado enquanto o produto segue ativo no site, perdendo venda por falta de opção disponível.",
-        "como": "Priorize a reposição da CAMISETA ALGODÃO PREMIUM MASC VERDE FLORESTA (tamanhos P, G, GG, XG zerados) e da linha infantil ALGODÃO PREMIUM (branco, cinza, offwhite) nos tamanhos 2, 4, 8 e 12, que têm preço de venda entre R$ 59,90 e R$ 79,90. Acione o fornecedor hoje com prazo de entrega até 29/12, para aproveitar ainda a virada de ano."
-      },
-      {
-        "titulo": "Reativar base de clientes com cupom exclusivo de Natal",
+        "titulo": "Converter alcance do Instagram em clique no link",
         "prioridade": "media",
         "categoria": "clientes",
-        "porque": "A loja está com clientes novos e recorrentes zerados no período — recompra custa zero de aquisição e é a alavanca mais barata disponível agora.",
-        "como": "Dispare WhatsApp e e-mail para toda a base com um cupom exclusivo 'NATAL15' (15% off adicional, cumulativo com a liquidação, válido só para quem já comprou antes) entre 21/12 e 24/12. Use o mesmo gancho do Reel campeão (904 views, 'modelagem perfeita') no texto da peça de e-mail para manter consistência de linguagem com o que já engaja no Instagram."
+        "porque": "Alcance subiu 52,3% e visualizações 46% em 30 dias, mas os cliques no link ficaram em 0 — a atenção não está virando visita ao site.",
+        "como": "Replique o formato Reel (os dois posts de maior desempenho, 904 e 598 views, são Reels) mostrando as peças da campanha de Natal, sempre com adesivo de link nos stories e CTA falado de 'arrasta pra cima'. Troque o link da bio para a coleção 'Liquida Dezembro' até o fim do mês."
       }
     ],
     "cronograma": [
       {
-        "data": "2026-12-20",
-        "titulo": "Subir banners de Natal e liquidação no site",
-        "detalhe": "Ativar a aba 'Liquidação de Inverno' com 40% off nas 90 peças paradas e configurar frete grátis acima de R$ 180 no checkout."
-      },
-      {
         "data": "2026-12-21",
-        "titulo": "Disparar WhatsApp/e-mail com cupom NATAL15",
-        "detalhe": "Enviar para toda a base de clientes o cupom exclusivo de reativação, cumulativo com a liquidação."
+        "titulo": "Subir campanha de Natal e disparar para a base",
+        "detalhe": "Publique banners e Reels da coleção 'Natal MANDI' e envie o e-mail/WhatsApp com a oferta de 20% off + frete grátis acima de R$180 ainda hoje."
       },
       {
         "data": "2026-12-22",
-        "titulo": "Postar Reel e Carrossel da campanha de Natal",
-        "detalhe": "Seguir o formato do Reel que bateu 904 views, destacando as camisetas em liquidação e o frete grátis."
+        "titulo": "Montar vitrine 'Liquida Dezembro' no site",
+        "detalhe": "Subir os 10 produtos mais parados com 30% off e banner fixo na home, separado da campanha de Natal."
       },
       {
         "data": "2026-12-23",
-        "titulo": "Acionar fornecedor para repor variações zeradas",
-        "detalhe": "Confirmar prazo de entrega até 29/12 para CAMISETA ALGODÃO PREMIUM verde floresta e linha infantil."
+        "titulo": "Gravar Reel com peça campeã para stories",
+        "detalhe": "Seguir pauta de stories do dia: produto em uso real ligado à campanha de Natal."
       },
       {
         "data": "2026-12-24",
-        "titulo": "Stories 'últimas horas' da liquidação de Natal",
-        "detalhe": "Reforçar urgência antes do feriado, lembrando frete grátis acima de R$180 e desconto de 30-40%."
+        "titulo": "Reforçar contagem regressiva da oferta",
+        "detalhe": "Postar stories de véspera de Natal reforçando frete grátis e prazo final da promoção."
+      },
+      {
+        "data": "2026-12-25",
+        "titulo": "Postar agradecimento de Natal e manter loja ativa",
+        "detalhe": "Stories de Natal com a marca e aviso de que a liquidação 'Liquida Dezembro' continua ativa até 31/12."
       },
       {
         "data": "2026-12-26",
-        "titulo": "Lançar campanha 'Esquenta Ano Novo'",
-        "detalhe": "Estender a liquidação das peças paradas com novo tema visual, mantendo o mesmo desconto de 40%."
+        "titulo": "Revisar giro da campanha de Natal",
+        "detalhe": "Checar quantas peças das 10 linhas paradas venderam e redistribuir estoque exposto no site conforme saída."
+      },
+      {
+        "data": "2026-12-28",
+        "titulo": "Abrir pedido de reposição das variações zeradas",
+        "detalhe": "Formalizar com o fornecedor a reposição da Camiseta Algodão Premium Verde Floresta e Off White/Cinza infantil, prazo 7 dias úteis."
       },
       {
         "data": "2026-12-29",
-        "titulo": "Checar chegada da reposição de estoque",
-        "detalhe": "Confirmar se as 154 variações zeradas já foram repostas e publicar nas redes que o tamanho voltou."
+        "titulo": "Lançar oferta 'Leve 2 + frete grátis' de Ano Novo",
+        "detalhe": "Ativar a régua de ticket médio para o fechamento de dezembro e abertura de janeiro, divulgando no Instagram e para a base."
+      }
+    ],
+    "pautaStories": [
+      {
+        "dia": "2026-12-23",
+        "diaSemana": "quarta",
+        "tema": "Peça campeã do Reel em uso real, puxando para a campanha de Natal"
       },
       {
-        "data": "2027-01-02",
-        "titulo": "Revisar giro da liquidação e recompra da base",
-        "detalhe": "Medir quanto do estoque parado girou, quantos clientes recorrentes usaram o cupom NATAL15 e ajustar desconto se sobrar estoque."
+        "dia": "2026-12-24",
+        "diaSemana": "quinta",
+        "tema": "Contagem regressiva: últimas horas de frete grátis e 20% off"
+      },
+      {
+        "dia": "2026-12-25",
+        "diaSemana": "sexta",
+        "tema": "Mensagem de Natal da marca e aviso que a liquidação continua"
+      },
+      {
+        "dia": "2026-12-26",
+        "diaSemana": "sábado",
+        "tema": "Bastidor da separação dos pedidos de Natal"
+      },
+      {
+        "dia": "2026-12-27",
+        "diaSemana": "domingo",
+        "tema": "Linha kids em clima de família (carrossel campeão)"
+      },
+      {
+        "dia": "2026-12-28",
+        "diaSemana": "segunda",
+        "tema": "Enquete: qual cor da Camiseta Algodão Premium deve voltar primeiro"
+      },
+      {
+        "dia": "2026-12-29",
+        "diaSemana": "terça",
+        "tema": "Oferta de Ano Novo: leve 2 peças e ganhe frete grátis"
       }
-    ]
+    ],
+    "pautaGeradaEm": "2026-12-21T20:03:47.486Z"
   }
 }
